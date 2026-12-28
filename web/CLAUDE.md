@@ -1,6 +1,7 @@
 # SOBRA Studio — web inmersiva
 
-Sitio de una sola página: todo está en `index.html` (HTML, CSS y JS en el mismo archivo).
+Sitio de una sola página: HTML, CSS y JS están en `index.html`. Los videos de trabajos van aparte,
+en `trabajos/` (un .mp4 y un .jpg de portada por proyecto). Al publicar hay que subir las dos cosas.
 Las imágenes (logo, S de aerosol) y el modelo 3D de la MacBook están embebidos en base64
 dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CSS y el JS.
 
@@ -12,7 +13,7 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 ## Estructura
 - Home (`#pg-home`): intro con partículas que forman la notebook → se abre → pantalla con logo
   SOBRA Studio → pregunta "¿Querés una página web como esta?" → carrusel de servicios (`#web`)
-  → laboratorio con S de partículas (`#lab`) → ejemplo edificio (`#ejemplo`) → Trabajemos juntos (`#contacto`).
+  → laboratorio con S de partículas (`#lab`) → ejemplo edificio (`#ejemplo`) → trabajos en video (`#trabajos`) → Trabajemos juntos (`#contacto`).
 - Páginas por hash: `#servicios` (`#pg-servicios`) y `#quienes-somos` (`#pg-quienes`).
 - Barra superior: logo + Servicios + Trabajemos juntos (sin menú hamburguesa).
 

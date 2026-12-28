@@ -177,6 +177,23 @@ p{margin:0}
   .demo-nav{padding:14px 16px}
 }
 
+/* ---------- TRABAJOS (videos en /trabajos) ---------- */
+#trabajos{position:relative;background:var(--negro);padding-block:14vh 16vh;border-top:1px solid var(--linea)}
+.tr-head{display:grid;gap:14px;margin-bottom:9vh}
+.tr-head h2{max-width:16ch}
+.tr-head p{color:var(--gris);max-width:52ch}
+.tr-item{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tr-item + .tr-item{margin-top:11vh}
+.tr-video{position:relative;aspect-ratio:16/9;background:#f4f5ef}
+.tr-video video{display:block;width:100%;height:100%;object-fit:cover}
+.tr-video video:fullscreen{object-fit:contain;background:#000}
+.tr-info{display:grid;gap:16px;justify-items:start}
+.tr-info h3{font-family:var(--f-titulo);font-weight:400;font-size:clamp(24px,2.6vw,36px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.tr-info p{color:var(--gris);font-size:16px}
+.tr-ctrl{display:flex;gap:20px}
+.tr-ctrl button{min-height:44px;padding:0;background:none;border:0;color:var(--blanco);font:700 14px var(--f-texto);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+@media (max-width:900px){.tr-item{grid-template-columns:minmax(0,1fr)}.tr-video{margin-inline:-24px}}
+
 /* ---------- LABORATORIO ---------- */
 #lab{position:relative;height:420vh;background:#000}
 .lab-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
@@ -411,6 +428,56 @@ body.on-page #pg-home{display:none}
 </section>
 
 
+
+<section id="trabajos" aria-label="Trabajos">
+  <div class="wrap"><div class="inner">
+    <div class="tr-head">
+      <div class="label">Trabajos</div>
+      <h2>Webs y sistemas que ya hicimos.</h2>
+      <p>Mirá cómo se ven y cómo se usan, en la compu y en el celular.</p>
+    </div>
+    <article class="tr-item">
+      <div class="tr-video"><video src="trabajos/crispines-reservas.mp4" poster="trabajos/crispines-reservas.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Los Crispines · Reservas"></video></div>
+      <div class="tr-info">
+        <div class="label">E-commerce · Reservas online</div>
+        <h3>Los Crispines</h3>
+        <p>Alojamiento en Añelo, Neuquén. El huésped mira las fotos, elige las fechas, ve el precio y reserva online, desde la compu o el celular.</p>
+        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
+        <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20un%20e-commerce%20como%20el%20de%20Los%20Crispines." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
+      </div>
+    </article>
+    <article class="tr-item">
+      <div class="tr-video"><video src="trabajos/ornella-tumini.mp4" poster="trabajos/ornella-tumini.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Ornella Tumini"></video></div>
+      <div class="tr-info">
+        <div class="label">Web corporativa</div>
+        <h3>Ornella Tumini</h3>
+        <p>La web de una creadora de contenido de viajes: su historia, sus guías a la venta y un espacio para que las marcas trabajen con ella.</p>
+        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
+        <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20una%20web%20como%20la%20de%20Ornella%20Tumini." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
+      </div>
+    </article>
+    <article class="tr-item">
+      <div class="tr-video"><video src="trabajos/animal-breathwork.mp4" poster="trabajos/animal-breathwork.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Animal Breathwork"></video></div>
+      <div class="tr-info">
+        <div class="label">Web corporativa</div>
+        <h3>Animal Breathwork</h3>
+        <p>Un método de respiración explicado paso a paso: sesiones individuales, experiencias en grupo, propuestas para empresas y eventos.</p>
+        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
+        <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20una%20web%20como%20la%20de%20Animal%20Breathwork." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
+      </div>
+    </article>
+    <article class="tr-item">
+      <div class="tr-video"><video src="trabajos/crispines-sistema.mp4" poster="trabajos/crispines-sistema.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Los Crispines · Gestión"></video></div>
+      <div class="tr-info">
+        <div class="label">Sistema a medida · Gestión</div>
+        <h3>Los Crispines</h3>
+        <p>Todo el negocio en un solo lugar: calendario de reservas, cobros, gastos y avance de obras. El video usa datos ficticios.</p>
+        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
+        <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20un%20sistema%20a%20medida%20como%20el%20de%20Los%20Crispines." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
+      </div>
+    </article>
+  </div></div>
+</section>
 
 <section id="contacto" aria-label="Trabajemos juntos">
   <canvas id="ctagl" aria-hidden="true"></canvas>
@@ -930,6 +997,18 @@ if(window.gsap&&window.ScrollTrigger){
   if(!reduce) gsap.from('.cta h1',{y:80,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:'#contacto',start:'top 70%'}});
   addEventListener('load',()=>ScrollTrigger.refresh());
 }
+/* ================= TRABAJOS: cada video corre solo mientras se ve ================= */
+document.querySelectorAll('.tr-item').forEach(it=>{
+  const v=it.querySelector('video'), b=it.querySelector('.tr-play'); let stopped=reduce;
+  v.muted=true;
+  const play=()=>{const p=v.play(); if(p) p.catch(()=>{});};
+  v.addEventListener('play',()=>{b.textContent='Pausar';});
+  v.addEventListener('pause',()=>{b.textContent='Reproducir';});
+  b.addEventListener('click',()=>{ stopped=!v.paused; stopped?v.pause():play(); });
+  it.querySelector('.tr-full').addEventListener('click',()=>{ play();
+    if(v.requestFullscreen) v.requestFullscreen().catch(()=>{}); else if(v.webkitEnterFullscreen) try{v.webkitEnterFullscreen();}catch(e){} });
+  new IntersectionObserver(es=>{ if(document.fullscreenElement===v) return; es[es.length-1].isIntersecting?(stopped||play()):v.pause(); },{threshold:.35}).observe(v);
+});
 chrome(); route();
 })();
 </script>
