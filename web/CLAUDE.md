@@ -53,3 +53,9 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 ## Navegación dentro de las secciones
 - El scroll inmersivo es solo del inicio. En `#pg-web` y `#pg-redes` el scroll es libre (Lenis no actúa ahí): no sumar escenas que atrapen el scroll.
 - Cada página tiene su barra fija (`.sub`); los botones apuntan a un id con `data-ir`. Si se suma una sección, sumar su botón.
+
+## Viralizaciones (`REELS` en `index.html`, capturas en `redes/`)
+- Los números salen de las capturas de Instagram que pasó Valentín. No redondear hacia arriba ni inventar datos que falten.
+- El reel de 3.177.384 es el mismo que figuraba con 2.201.531, y el de 723.382 parece ser el de 399.569: usar solo la última captura, no sumarlos.
+- Los totales de `#estadisticas` son la suma de los 6 reels: si cambia `REELS`, recalcularlos.
+- No se nombra al cliente hasta tener su permiso.
