@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>SOBRA Studio</title>
+<meta name="claude:search" content="Sitio web inmersivo de SOBRA Studio, estudio digital. Intro 3D con una notebook que se abre con el scroll, trabajos de webs y sistemas dentro de la pantalla, planes de redes sociales y contacto. Fondo negro, azul de marca y tipografía grande.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,6 +67,7 @@ p{margin:0}
 
 .wa-float{position:fixed;right:max(18px, env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:75;display:flex;align-items:center;gap:10px;background:var(--blanco);color:var(--negro);text-decoration:none;font-weight:800;font-size:14px;padding:14px 18px;min-height:48px;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s;pointer-events:none}
 .wa-float.on{opacity:1;transform:none;pointer-events:auto}
+body:not([data-view="home"]) .wa-float{opacity:1;transform:none;pointer-events:auto}
 .wa-float svg{width:20px;height:20px}
 
 /* ---------- INTRO ---------- */
@@ -178,25 +180,43 @@ p{margin:0}
 }
 
 /* ---------- TRABAJOS (videos en /trabajos) ---------- */
-#trabajos{position:relative;background:var(--negro);padding-block:14vh 16vh;border-top:1px solid var(--linea)}
-.tr-head{display:grid;gap:14px;margin-bottom:9vh}
-.tr-head h2{max-width:16ch}
-.tr-head p{color:var(--gris);max-width:52ch}
-.tr-item{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.tr-item + .tr-item{margin-top:11vh}
-.tr-video{position:relative;aspect-ratio:16/9;background:#f4f5ef}
-.tr-video video{display:block;width:100%;height:100%;object-fit:cover}
-.tr-video video:fullscreen{object-fit:contain;background:#000}
-.tr-info{display:grid;gap:16px;justify-items:start}
-.tr-info h3{font-family:var(--f-titulo);font-weight:400;font-size:clamp(24px,2.6vw,36px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
-.tr-info p{color:var(--gris);font-size:16px}
-.tr-ctrl{display:flex;gap:20px}
-.tr-ctrl button{min-height:44px;padding:0;background:none;border:0;color:var(--blanco);font:700 14px var(--f-texto);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
-@media (max-width:900px){.tr-item{grid-template-columns:minmax(0,1fr)}.tr-video{margin-inline:-24px}}
-
+#trabajos{position:relative;height:640vh;background:var(--negro);border-top:1px solid var(--linea)}
+.tr-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#trgl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tr-videos{position:absolute;width:2px;height:2px;overflow:hidden;opacity:0;pointer-events:none}
+.tr-ui{position:absolute;inset:0;pointer-events:none}
+.tr-ui .inner{position:relative;height:100%}
+.tr-panel{position:absolute;left:0;top:52%;width:min(360px,29vw);display:grid;gap:16px;justify-items:start;transform:translateY(calc(-50% + 28px));opacity:0;visibility:hidden;transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}
+.tr-panel.on{opacity:1;visibility:visible;transform:translateY(-50%);transition-delay:0s}
+.tr-panel.on a{pointer-events:auto}
+.tr-panel h3{font-family:var(--f-titulo);font-weight:400;font-size:clamp(26px,2.9vw,42px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.tr-panel p{color:var(--gris);font-size:16px}
+.tr-panel img{display:none}
+.tr-bar{position:absolute;left:0;bottom:calc(28px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:20px;opacity:0;transition:opacity .4s}
+.tr-bar.on{opacity:1}
+.tr-bar.on button{pointer-events:auto}
+.tr-dots{display:flex;gap:8px}
+.tr-dots i{width:28px;height:2px;background:rgba(255,255,255,.22)}
+.tr-dots i b{display:block;height:2px;background:var(--blanco);transform-origin:0 50%;transform:scaleX(0)}
+.tr-bar button{min-height:44px;padding:0;background:none;border:0;color:var(--blanco);font:700 14px var(--f-texto);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+@media (max-aspect-ratio:11/10){
+  .tr-panel{top:auto;bottom:calc(92px + env(safe-area-inset-bottom,0px));width:100%;max-width:520px;gap:10px;transform:translateY(28px)}
+  .tr-panel.on{transform:none}
+  .tr-panel p{font-size:15px;line-height:1.45}
+}
+@media (max-width:480px){.tr-dots{gap:6px}.tr-dots i{width:14px}}
+@media (max-width:480px) and (max-height:720px){.tr-panel{gap:8px}.tr-panel p{font-size:14px}}
+/* sin 3D: la misma información, quieta */
+#trabajos.plano{height:auto;padding-block:14vh}
+.plano .tr-sticky{position:static;height:auto}
+.plano #trgl,.plano .tr-bar,.plano .tr-videos{display:none}
+.plano .tr-ui{position:static;pointer-events:auto}
+.plano .tr-panel{position:static;width:100%;max-width:760px;opacity:1;visibility:visible;transform:none;margin-bottom:10vh}
+.plano .tr-panel a{pointer-events:auto}
+.plano .tr-panel img{display:block;width:100%;height:auto;border:1px solid var(--linea)}
 .th-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-bottom:6vh}
 .th-grid a{display:grid;gap:4px;text-decoration:none;align-content:start}
-.th-grid img{width:100%;height:auto;margin-bottom:12px}
+.th-grid img{width:100%;height:auto;margin-bottom:12px;border:1px solid var(--linea)}
 .th-grid b{font-family:var(--f-titulo);font-weight:400;font-size:17px;letter-spacing:-.02em;text-transform:uppercase}
 .th-grid span{font-size:14px;color:var(--gris)}
 .th-grid a:hover b{text-decoration:underline;text-underline-offset:6px}
@@ -252,7 +272,7 @@ footer .credit{flex-basis:100%;font-size:12px;color:rgba(255,255,255,.4)}
 
 /* ---------- PÁGINAS APARTE ---------- */
 body.on-page #pg-home{display:none}
-.page{background:var(--negro);padding-block:150px 0;position:relative;overflow:hidden}
+.page{background:var(--negro);padding-block:150px 0;position:relative;overflow:hidden;overflow:clip}
 .pg-hero{position:relative;display:grid;gap:24px;padding-bottom:12vh}
 .pg-hero .aer{position:absolute;right:-10vw;top:-10vh;height:90vh;width:auto;max-width:none;opacity:.5;pointer-events:none}
 .pg-hero h1{font-size:clamp(38px,6.4vw,96px);line-height:.95;max-width:11ch;position:relative}
@@ -451,10 +471,10 @@ body.on-page #pg-home{display:none}
     <div class="label">Trabajos</div>
     <h2>Webs y sistemas que ya hicimos.</h2>
     <div class="th-grid">
-      <a href="#desarrollo-web"><img src="trabajos/crispines-reservas.jpg" width="1280" height="720" loading="lazy" alt="Los Crispines"><b>Los Crispines</b><span>E-commerce</span></a>
-      <a href="#desarrollo-web"><img src="trabajos/ornella-tumini.jpg" width="1280" height="720" loading="lazy" alt="Ornella Tumini"><b>Ornella Tumini</b><span>Web corporativa</span></a>
-      <a href="#desarrollo-web"><img src="trabajos/animal-breathwork.jpg" width="1280" height="720" loading="lazy" alt="Animal Breathwork"><b>Animal Breathwork</b><span>Web corporativa</span></a>
-      <a href="#desarrollo-web"><img src="trabajos/crispines-sistema.jpg" width="1280" height="720" loading="lazy" alt="Los Crispines"><b>Los Crispines</b><span>Sistema a medida</span></a>
+      <a href="#desarrollo-web"><img src="trabajos/crispines-reservas-portada.jpg" width="1190" height="602" loading="lazy" alt="Los Crispines"><b>Los Crispines</b><span>E-commerce</span></a>
+      <a href="#desarrollo-web"><img src="trabajos/ornella-tumini-portada.jpg" width="1190" height="602" loading="lazy" alt="Ornella Tumini"><b>Ornella Tumini</b><span>Web corporativa</span></a>
+      <a href="#desarrollo-web"><img src="trabajos/animal-breathwork-portada.jpg" width="1190" height="602" loading="lazy" alt="Animal Breathwork"><b>Animal Breathwork</b><span>Web corporativa</span></a>
+      <a href="#desarrollo-web"><img src="trabajos/crispines-sistema-portada.jpg" width="1190" height="602" loading="lazy" alt="Los Crispines"><b>Los Crispines</b><span>Sistema a medida</span></a>
     </div>
     <a class="btn btn-blanco" href="#desarrollo-web" data-hot>Ver los trabajos en video</a>
   </div>
@@ -523,53 +543,46 @@ body.on-page #pg-home{display:none}
     <p>Diseñamos y desarrollamos tu web: landing pages, webs corporativas, tiendas online y sistemas a medida. Te contamos qué incluye cada una y cuánto sale.</p>
   </div></div>
 <section id="trabajos" aria-label="Trabajos">
-  <div class="wrap"><div class="inner">
-    <div class="tr-head">
-      <div class="label">Trabajos</div>
-      <h2>Webs y sistemas que ya hicimos.</h2>
-      <p>Mirá cómo se ven y cómo se usan, en la compu y en el celular.</p>
-    </div>
-    <article class="tr-item">
-      <div class="tr-video"><video src="trabajos/crispines-reservas.mp4" poster="trabajos/crispines-reservas.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Los Crispines · Reservas"></video></div>
-      <div class="tr-info">
+  <div class="tr-sticky">
+    <canvas id="trgl" aria-hidden="true"></canvas>
+    <div class="tr-videos" id="trVideos" aria-hidden="true"></div>
+    <div class="tr-ui wrap"><div class="inner">
+      <div class="tr-panel" id="trIntro">
+        <div class="label">Trabajos</div>
+        <h2>Webs y sistemas que ya hicimos.</h2>
+        <p>Bajá para abrir la compu y recorrerlos.</p>
+      </div>
+      <article class="tr-panel" data-work="crispines-reservas">
         <div class="label">E-commerce · Reservas online</div>
         <h3>Los Crispines</h3>
+        <img src="trabajos/crispines-reservas-portada.jpg" width="1190" height="602" loading="lazy" alt="Pantalla de Los Crispines">
         <p>Alojamiento en Añelo, Neuquén. El huésped mira las fotos, elige las fechas, ve el precio y reserva online, desde la compu o el celular.</p>
-        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
         <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20un%20e-commerce%20como%20el%20de%20Los%20Crispines." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
-      </div>
-    </article>
-    <article class="tr-item">
-      <div class="tr-video"><video src="trabajos/ornella-tumini.mp4" poster="trabajos/ornella-tumini.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Ornella Tumini"></video></div>
-      <div class="tr-info">
+      </article>
+      <article class="tr-panel" data-work="ornella-tumini">
         <div class="label">Web corporativa</div>
         <h3>Ornella Tumini</h3>
+        <img src="trabajos/ornella-tumini-portada.jpg" width="1190" height="602" loading="lazy" alt="Pantalla de Ornella Tumini">
         <p>La web de una creadora de contenido de viajes: su historia, sus guías a la venta y un espacio para que las marcas trabajen con ella.</p>
-        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
         <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20una%20web%20como%20la%20de%20Ornella%20Tumini." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
-      </div>
-    </article>
-    <article class="tr-item">
-      <div class="tr-video"><video src="trabajos/animal-breathwork.mp4" poster="trabajos/animal-breathwork.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Animal Breathwork"></video></div>
-      <div class="tr-info">
+      </article>
+      <article class="tr-panel" data-work="animal-breathwork">
         <div class="label">Web corporativa</div>
         <h3>Animal Breathwork</h3>
+        <img src="trabajos/animal-breathwork-portada.jpg" width="1190" height="602" loading="lazy" alt="Pantalla de Animal Breathwork">
         <p>Un método de respiración explicado paso a paso: sesiones individuales, experiencias en grupo, propuestas para empresas y eventos.</p>
-        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
         <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20una%20web%20como%20la%20de%20Animal%20Breathwork." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
-      </div>
-    </article>
-    <article class="tr-item">
-      <div class="tr-video"><video src="trabajos/crispines-sistema.mp4" poster="trabajos/crispines-sistema.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Video de Los Crispines · Gestión"></video></div>
-      <div class="tr-info">
+      </article>
+      <article class="tr-panel" data-work="crispines-sistema">
         <div class="label">Sistema a medida · Gestión</div>
         <h3>Los Crispines</h3>
+        <img src="trabajos/crispines-sistema-portada.jpg" width="1190" height="602" loading="lazy" alt="Pantalla de Los Crispines">
         <p>Todo el negocio en un solo lugar: calendario de reservas, cobros, gastos y avance de obras. El video usa datos ficticios.</p>
-        <div class="tr-ctrl"><button type="button" class="tr-play">Reproducir</button><button type="button" class="tr-full">Ver en grande</button></div>
         <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20un%20sistema%20a%20medida%20como%20el%20de%20Los%20Crispines." target="_blank" rel="noopener" data-hot>Quiero algo así</a>
-      </div>
-    </article>
-  </div></div>
+      </article>
+      <div class="tr-bar" id="trBar"><div class="tr-dots" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><button type="button" id="trPlay">Pausar</button></div>
+    </div></div>
+  </div>
 </section>
 
   <section class="block wrap"><div class="inner">
@@ -766,6 +779,14 @@ function studioEnv(renderer,tint=0x283b96){
 }
 function mkRad(stops){const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const g=x.createRadialGradient(128,128,0,128,128,128);stops.forEach(([o,col])=>g.addColorStop(o,col));x.fillStyle=g;x.fillRect(0,0,256,256);return new THREE.CanvasTexture(c);}
 
+// bisagra de la notebook: 0 cerrada, 1 abierta
+function lidRig(pivot){
+  const ud=pivot.userData||{};
+  const seat={hingeY:pivot.position.y,hingeZ:pivot.position.z,openX:ud.lidOpenX??0,closedX:ud.lidClosedX??1.94,targetY:ud.seatTargetY??.7};
+  seat.relY=(ud.screenBottomY??1.25)-seat.hingeY; seat.relZ=(ud.screenBottomZ??-13.2)-seat.hingeZ;
+  return o=>{pivot.rotation.x=seat.closedX+(seat.openX-seat.closedX)*o;const th=pivot.rotation.x;const sb=seat.hingeY+seat.relY*Math.cos(th)-seat.relZ*Math.sin(th);pivot.position.y=seat.hingeY+Math.max(0,seat.targetY-sb);};
+}
+
 function laptopScene(){
   const canvas=$('#gl');
   const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});
@@ -821,10 +842,7 @@ function laptopScene(){
       if('envMapIntensity' in m) m.envMapIntensity=1.6;
       m.userData.t0=m.transparent; m.transparent=true; m.opacity=0;
     });
-    const ud=pivot.userData||{};
-    const seat={hingeY:pivot.position.y,hingeZ:pivot.position.z,openX:ud.lidOpenX??0,closedX:ud.lidClosedX??1.94,targetY:ud.seatTargetY??.7};
-    seat.relY=(ud.screenBottomY??1.25)-seat.hingeY; seat.relZ=(ud.screenBottomZ??-13.2)-seat.hingeZ;
-    function setLid(o){pivot.rotation.x=seat.closedX+(seat.openX-seat.closedX)*o;const th=pivot.rotation.x;const sb=seat.hingeY+seat.relY*Math.cos(th)-seat.relZ*Math.sin(th);pivot.position.y=seat.hingeY+Math.max(0,seat.targetY-sb);}
+    const setLid=lidRig(pivot);
     model.updateMatrixWorld(true);
     const box=new THREE.Box3().setFromObject(model),c=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3());
     const fit=new THREE.Group(); fit.scale.setScalar(3.5/Math.max(size.x,size.z)); model.position.set(-c.x,-box.min.y,-c.z); fit.add(model);
@@ -1065,18 +1083,129 @@ if(window.gsap&&window.ScrollTrigger){
   if(!reduce) gsap.from('.cta h1',{y:80,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:'#contacto',start:'top 70%'}});
   addEventListener('load',()=>ScrollTrigger.refresh());
 }
-/* ================= TRABAJOS: cada video corre solo mientras se ve ================= */
-document.querySelectorAll('.tr-item').forEach(it=>{
-  const v=it.querySelector('video'), b=it.querySelector('.tr-play'); let stopped=reduce;
-  v.muted=true;
-  const play=()=>{const p=v.play(); if(p) p.catch(()=>{});};
-  v.addEventListener('play',()=>{b.textContent='Pausar';});
-  v.addEventListener('pause',()=>{b.textContent='Reproducir';});
-  b.addEventListener('click',()=>{ stopped=!v.paused; stopped?v.pause():play(); });
-  it.querySelector('.tr-full').addEventListener('click',()=>{ play();
-    if(v.requestFullscreen) v.requestFullscreen().catch(()=>{}); else if(v.webkitEnterFullscreen) try{v.webkitEnterFullscreen();}catch(e){} });
-  new IntersectionObserver(es=>{ if(document.fullscreenElement===v) return; es[es.length-1].isIntersecting?(stopped||play()):v.pause(); },{threshold:.35}).observe(v);
-});
+/* ================= TRABAJOS: la notebook se abre y muestra cada trabajo con el scroll =================
+   Cada archivo de /trabajos/*-pantallas trae las dos pantallas juntas: notebook a la izquierda, celular a la derecha. */
+const tr=$('#trabajos'), trIntro=$('#trIntro'), trPanels=[...tr.querySelectorAll('[data-work]')];
+const TR_FLAT=()=>tr.classList.add('plano');
+if(!hasGL||location.protocol==='file:') TR_FLAT();
+else { const io=new IntersectionObserver(es=>{ if(es[es.length-1].isIntersecting){ io.disconnect(); setTimeout(()=>{ try{worksScene();}catch(e){TR_FLAT();} },30); } },{rootMargin:'100% 0px'}); io.observe(tr); }
+function worksScene(){
+  const canvas=$('#trgl'), bar=$('#trBar'), btn=$('#trPlay'), dots=[...tr.querySelectorAll('.tr-dots b')];
+  const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.outputEncoding=THREE.sRGBEncoding; renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.45;
+  renderer.setClearColor(0x111214,1);
+  const scene=new THREE.Scene(); scene.environment=studioEnv(renderer);
+  const camera=new THREE.PerspectiveCamera(32,1,.05,80);
+  scene.add(new THREE.AmbientLight(0xaab6ff,.25));
+  const key=new THREE.DirectionalLight(0xffffff,1.4); key.position.set(3,6,5); scene.add(key);
+  const rim=new THREE.PointLight(0x3a52c8,5,14); rim.position.set(-3.5,2.5,-3); scene.add(rim);
+  const glow=new THREE.Mesh(new THREE.PlaneGeometry(9,6),new THREE.MeshBasicMaterial({map:mkRad([[0,'rgba(74,98,214,.8)'],[.45,'rgba(40,59,150,.2)'],[1,'rgba(40,59,150,0)']]),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,opacity:0}));
+  glow.position.set(0,1.2,-2.2); scene.add(glow);
+
+  /* --- trabajos: imagen fija primero, video apenas está listo --- */
+  const AW=1516, AH=704, LAP_H={'animal-breathwork':654};
+  const texOpts=t=>{t.minFilter=THREE.LinearMipmapLinearFilter;t.magFilter=THREE.LinearFilter;t.generateMipmaps=true;t.anisotropy=8;return t;};
+  const works=trPanels.map(el=>{ const f=el.dataset.work, lh=LAP_H[f]||604;
+    const w={lh,name:el.querySelector('h3').textContent,video:null,vtex:null,loading:false,base:null,still:texOpts(new THREE.Texture())};
+    fetch(`trabajos/${f}-pantallas.jpg`).then(r=>r.blob()).then(b=>loadImg(URL.createObjectURL(b))).catch(()=>null).then(im=>{ if(im){w.still.image=im;w.still.needsUpdate=true;} else TR_FLAT(); });
+    w.tex=()=>w.vtex&&w.video.readyState>=2?w.vtex:w.still;
+    w.load=()=>{ if(w.loading) return; w.loading=true;
+      fetch(`trabajos/${f}-pantallas.mp4`).then(r=>{if(!r.ok) throw 0; return r.blob();}).then(b=>{ const v=document.createElement('video');
+        v.muted=true; v.loop=true; v.playsInline=true; v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.src=URL.createObjectURL(b);
+        $('#trVideos').appendChild(v); w.video=v; w.vtex=texOpts(new THREE.VideoTexture(v)); }).catch(()=>{}); };
+    return w; });
+
+  /* --- escritorio SOBRA con la ventana del navegador --- */
+  const SWp=1600, SHp=1034, WX=36, WW=SWp-WX*2, BAR=46;
+  function desk(w,aer){ const c=document.createElement('canvas'); c.width=SWp; c.height=SHp; const x=c.getContext('2d');
+    x.fillStyle='#0c0d10'; x.fillRect(0,0,SWp,SHp);
+    if(aer){ const ah=SHp*1.5, aw=ah*aer.width/aer.height; x.globalAlpha=.7; x.drawImage(aer,SWp*.5-aw/2,SHp*.5-ah/2,aw,ah); x.globalAlpha=1; }
+    const vh=WW*w.lh/1190, top=(SHp-vh-BAR)/2; w.rect=[WX/SWp,(top+BAR)/SHp,WW/SWp,vh/SHp];
+    x.shadowColor='rgba(0,0,0,.6)'; x.shadowBlur=50; x.shadowOffsetY=20; x.fillStyle='#16181d'; x.fillRect(WX,top,WW,vh+BAR); x.shadowBlur=0; x.shadowOffsetY=0;
+    x.fillStyle='rgba(255,255,255,.28)'; for(let i=0;i<3;i++) x.fillRect(WX+20+i*20,top+17,12,12);
+    x.fillStyle='rgba(255,255,255,.72)'; x.font='700 19px Manrope, sans-serif'; x.textAlign='center'; x.textBaseline='middle'; x.fillText(w.name,SWp/2,top+BAR/2+1);
+    const t=new THREE.CanvasTexture(c); t.anisotropy=8; return t; }
+
+  const vert='varying vec2 vU; void main(){ vU=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }';
+  const U=()=>({value:null});
+  const scrMat=new THREE.ShaderMaterial({toneMapped:false,vertexShader:vert,
+    uniforms:{dA:U(),dB:U(),vA:U(),vB:U(),rA:{value:new THREE.Vector4()},rB:{value:new THREE.Vector4()},hA:{value:1},hB:{value:1},m:{value:0},lit:{value:0}},
+    fragmentShader:`uniform sampler2D dA,dB,vA,vB; uniform vec4 rA,rB; uniform float hA,hB,m,lit; varying vec2 vU;
+      vec3 pant(sampler2D d,sampler2D v,vec4 r,float h,vec2 u){ vec2 t=vec2(u.x,1.-u.y); vec2 q=(t-r.xy)/r.zw; vec2 c=clamp(q,.001,.999);
+        vec3 a=texture2D(d,u).rgb, b=texture2D(v,vec2(c.x*${(1190/AW).toFixed(6)},1.-c.y*h)).rgb;
+        vec2 e=step(vec2(0.),q)*step(q,vec2(1.)); return mix(a,b,e.x*e.y); }
+      void main(){ vec3 a=pant(dA,vA,rA,hA,vec2(vU.x,vU.y-m*.25)); vec3 b=pant(dB,vB,rB,hB,vU);
+        float w=step(vU.y,m*1.001-.0005); a*=1.-.6*m; gl_FragColor=vec4(mix(a,b,w)*lit,1.); }`});
+  const phMat=new THREE.ShaderMaterial({toneMapped:false,transparent:true,vertexShader:vert,uniforms:{v:U(),lit:{value:1}},
+    fragmentShader:`uniform sampler2D v; uniform float lit; varying vec2 vU;
+      void main(){ vec2 s=vec2(320.,704.), p=abs(vU-.5)*s-(s*.5-44.); float d=length(max(p,0.))-44.; float a=1.-smoothstep(-1.5,.5,d);
+        gl_FragColor=vec4(texture2D(v,vec2((1197.+vU.x*318.)/${AW}.,vU.y)).rgb*lit,a); }`});
+
+  /* --- celular --- */
+  const phone=new THREE.Group(); { const w=.72,h=1.52,r=.115,sh=new THREE.Shape(), x=-w/2,y=-h/2;
+    sh.moveTo(x+r,y); sh.lineTo(x+w-r,y); sh.quadraticCurveTo(x+w,y,x+w,y+r); sh.lineTo(x+w,y+h-r); sh.quadraticCurveTo(x+w,y+h,x+w-r,y+h); sh.lineTo(x+r,y+h); sh.quadraticCurveTo(x,y+h,x,y+h-r); sh.lineTo(x,y+r); sh.quadraticCurveTo(x,y,x+r,y);
+    const g=new THREE.ExtrudeGeometry(sh,{depth:.05,bevelEnabled:true,bevelSize:.012,bevelThickness:.012,bevelSegments:4,curveSegments:16}); g.translate(0,0,-.025);
+    phone.add(new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:0x14161c,metalness:.9,roughness:.32,envMapIntensity:1.6})));
+    const f=new THREE.Mesh(new THREE.PlaneGeometry(.678,1.49),phMat); f.position.z=.0385; phone.add(f); }
+  phone.visible=false; scene.add(phone);
+
+  let W=1,H=1,aspect=1;
+  function resize(){ const w=canvas.clientWidth,h=canvas.clientHeight; if(!w||!h) return; W=w;H=h;aspect=w/h; renderer.setSize(w,h,false); camera.aspect=aspect; camera.updateProjectionMatrix(); }
+  new ResizeObserver(resize).observe(canvas); resize();
+  let visible=false; new IntersectionObserver(es=>{visible=es[es.length-1].isIntersecting; if(!visible) works.forEach(w=>w.video&&w.video.pause());},{rootMargin:'50px'}).observe(tr);
+  let stopped=reduce; const label=()=>{btn.textContent=stopped?'Reproducir':'Pausar';}; label();
+  btn.addEventListener('click',()=>{stopped=!stopped;label();});
+
+  const bin=atob($('#glb').textContent.trim()), buf=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) buf[i]=bin.charCodeAt(i);
+  const gl=new THREE.GLTFLoader(); if(window.MeshoptDecoder) gl.setMeshoptDecoder(window.MeshoptDecoder);
+  gl.parse(buf.buffer,'',g=>loadImg(IMG_AER).then(aer=>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>build(g.scene,aer))),TR_FLAT);
+
+  function build(model,aer){
+    works.forEach(w=>{w.base=desk(w,aer);});
+    const screen=model.getObjectByName('Screen'); screen.material=scrMat;
+    model.traverse(o=>{ if(!o.isMesh||o===screen) return; (Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{
+      if(m.color&&m.color.r>.1&&m.color.r<.2&&Math.abs(m.color.r-m.color.b)<.02&&'metalness' in m){m.metalness=.85;m.roughness=Math.min(m.roughness??.4,.38);}
+      if('envMapIntensity' in m) m.envMapIntensity=1.6; }); });
+    const setLid=lidRig(model.getObjectByName('LidPivot'));
+    model.updateMatrixWorld(true);
+    const box=new THREE.Box3().setFromObject(model),c=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3());
+    const fit=new THREE.Group(); fit.scale.setScalar(3.5/Math.max(size.x,size.z)); model.position.set(-c.x,-box.min.y,-c.z); fit.add(model);
+    const laptop=new THREE.Group(); laptop.add(fit); scene.add(laptop);
+    const shadow=new THREE.Mesh(new THREE.PlaneGeometry(5.2,3.8),new THREE.MeshBasicMaterial({map:mkRad([[0,'rgba(0,0,0,.95)'],[.6,'rgba(0,0,0,.5)'],[1,'rgba(0,0,0,0)']]),transparent:true,depthWrite:false}));
+    shadow.rotation.x=-Math.PI/2; shadow.position.y=-.01; laptop.add(shadow);
+
+    const N=works.length, A0=.17, SEG=(1-A0)/N, T=.24;   // A0: apertura · T: parte de cada tramo que dura el cambio
+    let pS=null,mx=0,my=0,stage=-2; addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;});
+    const setStage=i=>{ if(i===stage) return; stage=i; trIntro.classList.toggle('on',i<0); trPanels.forEach((el,j)=>el.classList.toggle('on',j===i)); bar.classList.toggle('on',i>=0); };
+    const P0=new THREE.Vector3(),P1=new THREE.Vector3();
+    function frame(now){ requestAnimationFrame(frame); if(!visible||!W) return;
+      const r=tr.getBoundingClientRect(), q=clamp(-r.top/(tr.offsetHeight-innerHeight)); pS=pS===null?q:pS+(q-pS)*(reduce?1:.12);
+      const p=pS, t=now/1000, port=aspect<1.1, f=clamp((p-A0)/SEG,0,N-.0001), i=Math.floor(f), loc=f-i;
+      const m=i<N-1?ss(1-T,1,loc):0, cur=m>.5?i+1:i, a=works[i], b=works[Math.min(i+1,N-1)];
+      setStage(p<A0*.8?-1:cur);
+      dots.forEach((d,j)=>{d.style.transform=`scaleX(${clamp(f-j)})`;});
+      works[i].load(); if(loc>.3||p<A0) b.load();
+      works.forEach((w,j)=>{ if(!w.video) return; const on=!stopped&&(j===i||(j===i+1&&m>0)); if(on&&w.video.paused){const pr=w.video.play(); if(pr) pr.catch(()=>{});} else if(!on&&!w.video.paused) w.video.pause(); });
+      const open=ss(.015,.13,p), lit=ss(.06,.14,p), u=scrMat.uniforms;
+      u.dA.value=a.base; u.dB.value=b.base; u.vA.value=a.tex(); u.vB.value=b.tex(); u.rA.value.fromArray(a.rect); u.rB.value.fromArray(b.rect); u.hA.value=a.lh/AH; u.hB.value=b.lh/AH; u.m.value=m; u.lit.value=.02+.98*lit;
+      setLid(open);
+      laptop.rotation.y=-.55*(1-open)+(reduce?0:Math.sin(t*.3)*.03+mx*.08);
+      glow.material.opacity=lit*.3;
+      // celular: entra cuando la compu ya está abierta y da una vuelta en cada cambio
+      const inn=ss(.1,.17,p), near=port?ss(.28,.42,loc)*(1-ss(.68,.78,loc)):0;
+      phone.visible=inn>.001; phMat.uniforms.v.value=works[cur].tex();
+      P0.set(port?1.02:1.42,port?.95:.86,port?1.2:1.15); P1.set(0,1.5,port?3.2:2); P0.lerp(P1,near);
+      phone.position.copy(P0); phone.position.y+=(1-inn)*-2.4+(reduce?0:Math.sin(t*.9)*.025);
+      phone.scale.setScalar(port?1.15:.95); phone.rotation.set(-.04,-.24*(1-near)+m*Math.PI*2+(1-inn)*2,0);
+      // cámara: la imagen se corre para dejarle lugar al texto
+      const k=port?Math.max(1,1/aspect*(1+Math.max(0,aspect-.47)*1.7)):1.2+Math.max(0,1.78-aspect)*.7, push=1-.07*Math.sin(Math.PI*loc)*(i>=0&&p>A0?1:0);
+      camera.position.set((reduce?0:mx*.3),1.0+1.15*k*push+(1-open)*1.1,-.4+6.3*k*push); camera.lookAt(0,.98,-.4);
+      const sx=port?0:-W*.15, sy=port?H*.185:-H*.02; camera.setViewOffset(W,H,sx,sy,W,H);
+      renderer.render(scene,camera);
+    }
+    requestAnimationFrame(frame);
+  }
+}
 chrome(); route();
 })();
 </script>
