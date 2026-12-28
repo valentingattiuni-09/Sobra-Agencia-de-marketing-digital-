@@ -35,7 +35,7 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - Tiene que verse perfecto en celular.
 
 ## Pendiente
-- Estadísticas de redes (`#estadisticas`): hoy explica qué se mide. Sumar números reales de clientes; no inventarlos.
+- Estadísticas de redes (`#estadisticas`): totales reales de los 6 reels y qué se mide. No inventar números.
 - WhatsApp: todos los botones usan el número de prueba 5490000000000 → reemplazar por el real
   (buscar y reemplazar `5490000000000` y el texto `+54 9 XXXX XXX-XXXX`).
 - El crédito del modelo de la MacBook (CC BY 4.0) tiene que seguir visible en algún lugar.
@@ -54,8 +54,8 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - El scroll inmersivo es solo del inicio. En `#pg-web` y `#pg-redes` el scroll es libre (Lenis no actúa ahí): no sumar escenas que atrapen el scroll.
 - Cada página tiene su barra fija (`.sub`); los botones apuntan a un id con `data-ir`. Si se suma una sección, sumar su botón.
 
-## Viralizaciones (`REELS` en `index.html`, capturas en `redes/`)
-- Los números salen de las capturas de Instagram que pasó Valentín. No redondear hacia arriba ni inventar datos que falten.
-- El reel de 3.177.384 es el mismo que figuraba con 2.201.531, y el de 723.382 parece ser el de 399.569: usar solo la última captura, no sumarlos.
-- Los totales de `#estadisticas` son la suma de los 6 reels: si cambia `REELS`, recalcularlos.
+## Viralizaciones (`#viralizaciones`, capturas en `redes/`)
+- Se muestran las capturas reales de Instagram, enteras y a la vista. No reemplazarlas por gráficos propios ni esconderlas detrás de un botón (pedido de Valentín).
+- La de 2.201.531 es el mismo reel que llegó a 3.177.384, y así se aclara en la página.
+- Los totales de `#estadisticas` suman 6 reels distintos (sin la de 2.201.531). Si se agrega uno, recalcularlos.
 - No se nombra al cliente hasta tener su permiso.
