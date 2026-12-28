@@ -13,9 +13,12 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 ## Estructura
 - Home (`#pg-home`): intro con partículas que forman la notebook → se abre → pantalla con logo
   SOBRA Studio → pregunta "¿Querés una página web como esta?" → carrusel de servicios (`#web`)
-  → laboratorio con S de partículas (`#lab`) → ejemplo edificio (`#ejemplo`) → trabajos en video (`#trabajos`) → Trabajemos juntos (`#contacto`).
-- Páginas por hash: `#servicios` (`#pg-servicios`) y `#quienes-somos` (`#pg-quienes`).
-- Barra superior: logo + Servicios + Trabajemos juntos (sin menú hamburguesa).
+  → laboratorio con S de partículas (`#lab`) → ejemplo edificio (`#ejemplo`) → portadas de trabajos (`#trabajos-home`) → Trabajemos juntos (`#contacto`).
+- Páginas por hash: `#desarrollo-web` (`#pg-web`: videos de trabajos y precios web), `#redes-sociales`
+  (`#pg-redes`: cómo trabajamos, estadísticas y planes) y `#quienes-somos` (`#pg-quienes`).
+  El link viejo `#servicios` lleva a `#desarrollo-web`.
+- Barra superior: logo + Diseño web y sistemas a medida + Estrategia para redes sociales
+  (en celular: Web y sistemas + Redes sociales; sin menú hamburguesa).
 
 ## Servicios y precios (no inventar otros)
 - Landing page: desde USD 250
@@ -32,6 +35,7 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - Tiene que verse perfecto en celular.
 
 ## Pendiente
+- Estadísticas de redes (`#estadisticas`): hoy explica qué se mide. Sumar números reales de clientes; no inventarlos.
 - WhatsApp: todos los botones usan el número de prueba 5490000000000 → reemplazar por el real
   (buscar y reemplazar `5490000000000` y el texto `+54 9 XXXX XXX-XXXX`).
 - El crédito del modelo de la MacBook (CC BY 4.0) tiene que seguir visible en algún lugar.
