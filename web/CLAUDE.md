@@ -1,7 +1,7 @@
 # SOBRA Studio — web inmersiva
 
 Sitio de una sola página: HTML, CSS y JS están en `index.html`. Los videos de trabajos van aparte,
-en `trabajos/` (por proyecto: `-pantallas.mp4`, `-pantallas.jpg` y `-portada.jpg`). Al publicar hay que subir las dos cosas.
+en `trabajos/` (por proyecto: `-pantallas.mp4`, `-pantallas.jpg`, `-portada.jpg`, y el video completo `.mp4` con su `.jpg`). Al publicar hay que subir las dos cosas.
 Las imágenes (logo, S de aerosol) y el modelo 3D de la MacBook están embebidos en base64
 dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CSS y el JS.
 
@@ -14,7 +14,7 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - Home (`#pg-home`): intro con partículas que forman la notebook → se abre → pantalla con logo
   SOBRA Studio → pregunta "¿Querés una página web como esta?" → carrusel de servicios (`#web`)
   → laboratorio con S de partículas (`#lab`) → ejemplo edificio (`#ejemplo`) → portadas de trabajos (`#trabajos-home`) → Trabajemos juntos (`#contacto`).
-- Páginas por hash: `#desarrollo-web` (`#pg-web`: `#trabajos` = notebook 3D que se abre y cambia de trabajo con el scroll, y precios web), `#redes-sociales`
+- Páginas por hash: `#desarrollo-web` (`#pg-web`: `#trabajos` = notebook 3D que se abre al llegar; el trabajo se elige con botones, y precios web), `#redes-sociales`
   (`#pg-redes`: cómo trabajamos, estadísticas y planes) y `#quienes-somos` (`#pg-quienes`).
   El link viejo `#servicios` lleva a `#desarrollo-web`.
 - Barra superior: logo + Diseño web y sistemas a medida + Estrategia para redes sociales
@@ -46,6 +46,10 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 ## Escena de trabajos (`worksScene`)
 - Cada `trabajos/<proyecto>-pantallas.mp4` mide 1516x704 y trae las dos pantallas juntas, sin fondo:
   notebook a la izquierda (1190 px de ancho, 604 de alto; Animal Breathwork 654) y celular a la derecha (320x704, desde x=1196).
-- Para sumar un trabajo: agregar sus tres archivos, un `<article class="tr-panel" data-work="proyecto">` y un punto más en `#trBar`.
-- No volver a mostrar los videos sobre fondo claro: van siempre dentro de la notebook, sobre negro.
+- Para sumar un trabajo: agregar sus cinco archivos, un `<article class="tr-panel" data-work="proyecto">` y un botón más en `.tr-tabs` (mismo orden).
+- No volver a mostrar los videos sobre fondo claro: van dentro de la notebook, sobre negro. El video completo se abre aparte con "Ver video completo" (`#trVer`).
 - Sin WebGL, o abriendo el archivo con doble clic, se ve la versión quieta (`.plano`).
+
+## Navegación dentro de las secciones
+- El scroll inmersivo es solo del inicio. En `#pg-web` y `#pg-redes` el scroll es libre (Lenis no actúa ahí): no sumar escenas que atrapen el scroll.
+- Cada página tiene su barra fija (`.sub`); los botones apuntan a un id con `data-ir`. Si se suma una sección, sumar su botón.
