@@ -56,6 +56,6 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 
 ## Viralizaciones (`#viralizaciones`, capturas en `redes/`)
 - Se muestran las capturas reales de Instagram, enteras y a la vista. No reemplazarlas por gráficos propios ni esconderlas detrás de un botón (pedido de Valentín).
-- La captura de 2.201.531 va recortada antes del gráfico (pedido de Valentín). Es el mismo reel que llegó a 3.177.384: mantener esa aclaración y no sumarla a los totales. Las capturas no se retocan (ni fechas ni números).
+- La captura de 2.201.531 y la de 3.177.384 van recortadas justo antes de las fechas del gráfico, y todas sin la barra de hora y batería (pedido de Valentín). La de 2.201.531 es el mismo reel que llegó a 3.177.384: mantener esa aclaración y no sumarla a los totales. Las capturas no se retocan (ni fechas ni números).
 - Los totales de `#estadisticas` suman 6 reels distintos. Si se agrega uno, recalcularlos.
 - No se nombra al cliente hasta tener su permiso.
