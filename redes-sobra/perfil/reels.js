@@ -1,0 +1,16 @@
+// Textos y portadas de los reels: node reels.js <carpeta de salida>
+const {chromium}=require('playwright'),O=process.argv[2];
+const X=[['a1','`Para vos es<br>un día de ${h("trabajo")}`'],['a2','`Para otro es<br>${h("imposible")} no mirar`'],['a3','`Lo que se ${h("mezcla")}<br>se queda en la cabeza`'],['a4','`Grabá ${h("cómo")} lo hacés`'],['a5','`Y ahí sí,<br>mostrá el ${h("final")}`'],
+['b0','`Un reel en<br>${h("cuatro tomas")}`'],['b1','`1. ${h("Lo que cae")}`'],['b2','`2. ${h("Lo que se mezcla")}`'],['b3','`3. ${h("Lo que brilla")}`'],['b4','`4. ${h("Lo que se come")}`'],
+['c1','`Una web que ${h("reserva")}`','Los Crispines'],['c2','`Una que cuenta<br>${h("quién es")}`','Ornella Tumini'],['c3','`Una que ${h("invita")}`','Animal Breathwork'],['c4','`Y un sistema<br>que ${h("ordena")}`','Los Crispines, con datos de ejemplo']];
+const E=[['fa','Vos hacés el helado<br>Nosotros, el ${h("reel")}','REELS'],['fb','¿Los armamos<br>${h("con vos")}?','REELS'],['fc','¿La próxima<br>es ${h("la tuya")}?','WEB']];
+const ab="'linear-gradient(rgba(20,20,21,.35),rgba(20,20,21,.62) 30%,rgba(20,20,21,.25) 60%,rgba(20,20,21,.55))'";
+const C=[['rmezclas',`bg('4756436.jpg','35% 50%','cover','grayscale(1)',${ab})+T(430,\`Para vos es trabajo<br>Para otro es \${h('antojo')}\`,'c')+F('../privado/m3.jpg',120,1180,200,290,-5)+F('../privado/m2.jpg',760,1180,200,290,5)`],
+['rtomas',`bg('36723641.jpg','50% 50%','cover','grayscale(1)',${ab})+T(430,\`Un reel en<br>\${h('cuatro tomas')}\`,'c')+F('../privado/m10.jpg',770,1190,195,285,5)`],
+['rpaginas',`bg('3975680.jpg','60% 62%','cover','grayscale(1)',${ab})+T(430,\`Páginas que<br>\${h('hicimos')}\`,'c')+F('ornella-compu.jpg',110,1230,350,225,-4,'0 0')+F('reservas-compu.jpg',620,1230,350,225,4,'0 0')`]];
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+__dirname+'/perfil.html?c=0');
+const shot=async(js,f,t)=>{await p.evaluate(s=>{document.documentElement.style.background=document.body.style.background='transparent';document.body.style.cssText+=';margin:0;display:block';document.body.innerHTML='<div class="p" style="width:1080px;height:1920px;background:none;position:relative;overflow:hidden">'+(0,eval)(s)+'</div>'},js);await p.evaluate(()=>document.fonts.ready);await p.waitForLoadState('networkidle');await p.waitForTimeout(150);await p.screenshot({path:f,omitBackground:t,...(t?{}:{type:'jpeg',quality:88})})};
+for(const [n,t,s] of X)await shot((s?'':'`<div style="inset:0 0 auto;height:760px;background:linear-gradient(rgba(20,20,21,.72),rgba(20,20,21,.5) 60%,transparent)"></div>`+')+`T(${s?250:300},${t},'c','font-size:74px;text-shadow:0 2px 6px #000b,0 4px 34px #000d')`+(s?`+T(1690,'${s}','','font-size:32px')`:''),`${O}/${n}.png`,true);
+for(const [n,t,w] of E)await shot(`DK+T(640,\`${t}\`,'c','font-size:78px')+T(960,\`Escribinos \${y('${w}')}\`,'','font-size:46px')+\`<img class="l" src="fotos/logo-pincel.png" style="left:390px;width:300px;bottom:560px">\``,`${O}/${n}.jpg`,false);
+for(const [n,j] of C)await shot(j+`+\`<img class="l" src="fotos/logo-pincel.png" style="left:430px;width:220px;bottom:300px">\``,`${__dirname}/placas/${n}-1.jpg`,false);
+await b.close()})()

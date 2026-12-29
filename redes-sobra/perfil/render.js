@@ -1,7 +1,7 @@
 // node render.js            todos los carruseles
 // node render.js seis hola  solo esos
 const {chromium}=require('playwright');
-const N=['redes','tienda','sistemas','instagram','precios','bot','hola','seis','carrito','planilla','google','celular','reserva','oficio','interior','obra','tres','proceso','foto','campana','paginas'];
+const N=['redes','tienda','sistemas','instagram','precios','bot','hola','seis','carrito','planilla','google','celular','reserva','oficio','interior','obra','tres','proceso','foto','campana','paginas','mezclas','tomas','ideas','planes','prueba','incluye','privado','helado','calendario','cobros','insumos','preguntas','oficina','landing','ornella','vacaciones'];
 (async()=>{const b=await chromium.launch(),q=process.argv.length>2?process.argv.slice(2):[...N];
 await Promise.all([0,1,2].map(async()=>{const p=await b.newPage({viewport:{width:5400,height:1350}});let n;
 while(n=q.shift()){await p.goto('file://'+__dirname+'/perfil.html?c='+N.indexOf(n));await p.evaluate(()=>document.fonts.ready);await p.waitForLoadState('networkidle');
