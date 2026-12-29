@@ -1,3 +1,3 @@
 Fotos: Pexels (licencia Pexels), el nombre de cada archivo es su número en pexels.com/photo/NUMERO. Las capturas y pantallas son de la web de SOBRA. logo-pincel.png salió de una captura del perfil: reemplazar por el original.
 Los archivos que empiezan con u son de Unsplash (licencia Unsplash): images.unsplash.com/photo-NUMERO...
-La carpeta privado/ no está en el repo: son fotos, videos y piezas de Mestura (Drive de SOBRA) y capturas de la tienda de prueba de Albertito Calzados. Sin esa carpeta, las placas de tres, proceso, foto, campana, paginas, tienda-4, oficio-3, oficio-5, instagram-5 y google-1 salen incompletas.
+La carpeta privado/ no está en el repo: son fotos, videos y piezas de Mestura (Drive de SOBRA) y capturas de la tienda de prueba de Albertito Calzados. Sin esa carpeta, las placas de tres, proceso, foto, campana, paginas, tienda-4, oficio-3, oficio-5 e instagram-5 salen incompletas.
