@@ -1,0 +1,34 @@
+[
+ {
+  "cuando": "Escriben REDES",
+  "texto": "¡Buenas! Gracias por escribir 🤙\nContame tu usuario y qué te gustaría lograr: más ventas, más consultas o que te conozcan.\n¿Hoy quién maneja la cuenta?"
+ },
+ {
+  "cuando": "Escriben TIENDA",
+  "texto": "¡Buenas! Gracias por escribir 🤙\n¿Qué vendés y cuántos productos tenés, más o menos?\n¿Hoy vendés por Instagram, por WhatsApp o ya tenés una tienda?"
+ },
+ {
+  "cuando": "Escriben WEB",
+  "texto": "¡Buenas! Gracias por escribir 🤙\nContame qué hacés y qué te gustaría que haga la gente cuando entra: escribirte, reservar o comprar.\nSi ya tenés una web, pasámela y la miro."
+ },
+ {
+  "cuando": "Escriben SISTEMA",
+  "texto": "¡Buenas! Gracias por escribir 🤙\nContame de qué es tu negocio y qué te hace perder más tiempo hoy.\n¿Dónde anotás las cosas: cuaderno, Excel, WhatsApp?"
+ },
+ {
+  "cuando": "Preguntan el precio",
+  "texto": "¡Buenas! Te paso los valores para que tengas una idea:\nLanding, desde USD 250\nWeb completa, desde USD 450\nTienda, desde USD 850\nSistema a medida, desde USD 2.400\nRedes, desde USD 250 por mes\nContame qué necesitás y te digo cuál te conviene."
+ },
+ {
+  "cuando": "Ya contaron lo que necesitan",
+  "texto": "Buenísimo, te entendí. Lo mejor es que lo charlemos un ratito así te paso algo concreto.\n¿Te queda mejor a la mañana o a la tarde? Pasame tu WhatsApp y coordinamos."
+ },
+ {
+  "cuando": "No contestaron más",
+  "texto": "¡Buenas! ¿Cómo va? Quedó pendiente lo que charlamos.\nSi seguís con la idea, avisame y lo vemos. Y si no es el momento, todo bien 🤙"
+ },
+ {
+  "cuando": "Comentan en el post",
+  "texto": "¡Gracias por comentar! Te escribimos por privado 🤙"
+ }
+]

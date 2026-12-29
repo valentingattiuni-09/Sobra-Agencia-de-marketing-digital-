@@ -19,7 +19,8 @@
    "Qué tuvo de distinto: 23 segundos contra 14, 296 compartidos contra 58, 355 guardados contra 111.",
    "Las vistas son lindas, la estrategia es otra cosa. Dos surfistas entrando al mar."
   ],
-  "estado": "propuesta, sin aprobar"
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Vistas y seguidores"
  },
  {
   "foco": "E-commerce",
@@ -41,7 +42,8 @@
    "Una tienda que manejás vos. Capturas de una web de reservas hecha por SOBRA.",
    "Vos andá al agua. E-commerce desde USD 850. Surfista con tabla sobre las rocas."
   ],
-  "estado": "propuesta, sin aprobar"
+  "estado": "propuesta, sin aprobar",
+  "titulo": "La tienda y el agua"
  },
  {
   "foco": "Sistemas a medida",
@@ -62,6 +64,76 @@
    "WhatsApp cambió otra vez: desde el mensaje 1.001 de cada mes Meta cobra por responder, solo en la API.",
    "Todo en una pantalla. Capturas de un sistema de gestión hecho por SOBRA con números de ejemplo.",
    "Primero charlamos, después lo armamos. Sistemas a medida desde USD 2.400."
+  ],
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Tu sistema a medida"
+ },
+ {
+  "foco": "Manejo de redes",
+  "titulo": "Sr. Instagram",
+  "publish_at": "2027-01-08T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/instagram-1.jpg",
+   "placas/instagram-2.jpg",
+   "placas/instagram-3.jpg",
+   "placas/instagram-4.jpg",
+   "placas/instagram-5.jpg"
+  ],
+  "caption": "Nos vas a marear, Sr. Instagram 😵‍💫\n\nTres cambios de este año que te conviene saber:\n\n1. Si tu cuenta sube sobre todo posts de otros, ya no la recomienda a quien no te sigue.\n2. Si hacés algo realista con IA, va con etiqueta. Sin ella no lo recomienda. Ponerla no te baja el alcance.\n3. Tenés 15 minutos para corregir una historia ya subida.\n\nLo que sigue funcionando es mostrar lo tuyo. ¿Te ayudamos a contarlo? Escribinos REDES.",
+  "alt": [
+   "Nos vas a marear, Sr. Instagram. Surfista caminando al atardecer.",
+   "Si copiás, no te muestra: las cuentas que suben sobre todo posts ajenos ya no se recomiendan.",
+   "¿Usás IA? Avisá: el contenido realista hecho con IA va con etiqueta.",
+   "¿Le pifiaste a la historia? 15 minutos para corregirla.",
+   "Lo que sirve no cambió: mostrar lo tuyo."
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "E-commerce y webs",
+  "titulo": "¿Cuánto sale una web?",
+  "publish_at": "2027-01-10T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/precios-1.jpg",
+   "placas/precios-2.jpg",
+   "placas/precios-3.jpg",
+   "placas/precios-4.jpg",
+   "placas/precios-5.jpg"
+  ],
+  "caption": "¿Cuánto sale una web? Te lo decimos sin dar vueltas 🚐\n\nLanding, desde USD 250.\nWeb completa, desde USD 450.\nTienda online, desde USD 850.\n\n¿Cuál es la tuya? Depende de qué necesitás que haga la gente cuando entra.\n\nEscribinos WEB, contanos qué hacés y te decimos cuál conviene. Y si no necesitás una, también.",
+  "alt": [
+   "¿Cuánto sale una web? Auto clásico con tablas en el techo.",
+   "Una landing, desde USD 250.",
+   "Una web completa, desde USD 450. Capturas de una web hecha por SOBRA.",
+   "Una tienda online, desde USD 850.",
+   "¿No sabés cuál es la tuya? Escribinos WEB."
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Sistemas a medida",
+  "titulo": "El bot de WhatsApp",
+  "publish_at": "2027-01-12T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/bot-1.jpg",
+   "placas/bot-2.jpg",
+   "placas/bot-3.jpg",
+   "placas/bot-4.jpg",
+   "placas/bot-5.jpg"
+  ],
+  "caption": "¿WhatsApp contestando mientras vos no estás? Ya se puede 🤙\n\nMeta tiene un agente dentro de WhatsApp Business que funciona en Argentina. Responde con lo que vos le cargás.\n\nAhí está la trampa: si el precio que cargaste está viejo, contesta el viejo. Antes del bot va el orden.\n\nHacemos sistemas que juntan clientes, cobros y reservas en un solo lugar.\n\nEscribinos SISTEMA y contanos cómo trabajás.",
+  "alt": [
+   "¿Y si WhatsApp contesta mientras vos no estás?",
+   "Meta sacó un agente en WhatsApp Business que ya funciona en Argentina.",
+   "Pero ojo con qué le cargás: si el precio está viejo, responde el viejo.",
+   "Primero, el orden. Capturas de un sistema hecho por SOBRA con números de ejemplo.",
+   "Vos ocupate de lo que te gusta. Escribinos SISTEMA."
   ],
   "estado": "propuesta, sin aprobar"
  }
