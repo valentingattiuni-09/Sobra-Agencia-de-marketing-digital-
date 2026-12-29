@@ -8,13 +8,13 @@ if '.r{' not in css: css+='.r{display:grid;grid-template-columns:repeat(auto-fit
 css=re.sub(r'content="Tres carruseles[^"]*"','content="Carruseles de Instagram de SOBRA Studio para revisar, con el texto de cada publicación y las respuestas para los mensajes que lleguen."',css)
 D=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo']
 import datetime as d
-h=css+'</style></head><body><main><h1>Enero en <b>SOBRA</b></h1><p style="margin:0">Quince publicaciones, una cada dos días a las 20:00. Tocá una para verla entera. No hay nada programado.</p><nav class="g" aria-label="Publicaciones de enero">'
+h=css+f'</style></head><body><main><h1>Lo que viene en <b>SOBRA</b></h1><p style="margin:0">{len(C)} publicaciones, una cada dos días a las 20:00. Tocá una para verla entera. No hay nada programado.</p><nav class="g" aria-label="Publicaciones">'
 for c in C:
-    s=c['imagenes'][0].split('/')[1].rsplit('-',1)[0];n=int(c['publish_at'][8:10]);h+=f'<a href="#v-{s}"><img src="{c["imagenes"][0]}" width="1080" height="1350" alt=""><span><b>{n}</b> {c["titulo"]}</span></a>'
+    s=c['imagenes'][0].split('/')[1].rsplit('-',1)[0];n=c['publish_at'][8:10].lstrip('0')+'/'+c['publish_at'][6];h+=f'<a href="#v-{s}"><img src="{c["imagenes"][0]}" width="1080" height="1350" alt=""><span><b>{n}</b> {c["titulo"]}</span></a>'
 h+='</nav>'
 for c in C:
     s=c['imagenes'][0].split('/')[1].rsplit('-',1)[0];f=d.datetime.fromisoformat(c['publish_at'])
-    h+=f'<section id="v-{s}"><div class="c" id="{s}" tabindex="0" aria-label="Carrusel {c["titulo"]}">'+''.join(f'<img src="{i}" width="1080" height="1350" loading="lazy" alt="{a}">' for i,a in zip(c['imagenes'],c['alt']))+f'</div><div class="x"><h2>{c["titulo"]}</h2><p class="d">{D[f.weekday()]} {f.day} de enero, 20:00 · {c["foco"]}</p>{"<p>Borrador: faltan tu historia y tus fotos.</p>" if s=="hola" else ""}<nav><button data-c="{s}" data-d="-1">Anterior</button><button data-c="{s}" data-d="1">Siguiente</button></nav><p>{c["caption"]}</p></div></section>'
+    h+=f'<section id="v-{s}"><div class="c" id="{s}" tabindex="0" aria-label="Carrusel {c["titulo"]}">'+''.join(f'<img src="{i}" width="1080" height="1350" loading="lazy" alt="{a.replace(chr(34),'&quot;')}">' for i,a in zip(c['imagenes'],c['alt']))+f'</div><div class="x"><h2>{c["titulo"]}</h2><p class="d">{D[f.weekday()]} {f.day} de {"enero" if f.month==1 else "febrero"}, 20:00 · {c["foco"]}</p>{"<p>Borrador: faltan tu historia y tus fotos.</p>" if s=="hola" else ""}<nav><button data-c="{s}" data-d="-1">Anterior</button><button data-c="{s}" data-d="1">Siguiente</button></nav><p>{c["caption"]}</p></div></section>'
 h+='<h2>Cuando nos escriben</h2><div class="r">'+''.join(f'<div><h3>{q["cuando"]}</h3><p>{q["texto"]}</p><button data-t>Copiar</button></div>' for q in Q)+'</div></main>'
 h+='''<script>{for(const b of document.querySelectorAll('[data-c]'))b.onclick=()=>{const c=document.getElementById(b.dataset.c);c.scrollBy({left:b.dataset.d*c.clientWidth,behavior:'smooth'})};for(const b of document.querySelectorAll('[data-t]'))b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.textContent);b.textContent='Copiado'}catch{getSelection().selectAllChildren(p);b.textContent='Seleccionado'}setTimeout(()=>b.textContent='Copiar',1600)}}</script></body></html>'''
 open('index.html','w').write(h)

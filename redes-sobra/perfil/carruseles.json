@@ -1,7 +1,30 @@
 [
  {
-  "foco": "Manejo de redes",
+  "foco": "Presentación",
   "publish_at": "2027-01-02T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/tres-1.jpg",
+   "placas/tres-2.jpg",
+   "placas/tres-3.jpg",
+   "placas/tres-4.jpg",
+   "placas/tres-5.jpg"
+  ],
+  "caption": "Hay tres cosas que hacemos muy bien 🤙\n\n1. Tiendas online, para vender sin estar atado al local.\n2. Sistemas a medida, para juntar lo que hoy tenés en mil lados.\n3. Redes para los que cocinan lo que venden: heladerías, pastelerías, panaderías, cafés.\n\nLas fotos de helado son de Mestura, cliente nuestro.\n\nEscribinos TIENDA, SISTEMA o REDES, según lo que necesites.",
+  "alt": [
+   "Somos buenos en tres cosas. la tercera da hambre. Manos con paletas heladas frente al cartel de Mestura.",
+   "1. Tiendas online. Tus productos, el carrito y el pago, cómodos desde el celu. La tienda de Albertito Calzados, en versión de prueba. Tienda de Albertito Calzados en compu y celular.",
+   "2. Sistemas a medida. Cobros, gastos y obras en un solo lugar. El sistema de Los Crispines, con números de ejemplo. Sistema de Los Crispines en compu y celular.",
+   "3. Redes que dan hambre. Mostramos cómo se hace lo que vendés. Heladerías, pastelerías, panaderías, cafés y todo el que cocina su producto. Bocha de helado de frutilla en primer plano.",
+   "¿Cuál necesitás? Escribinos esa palabra y arrancamos"
+  ],
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Tres cosas"
+ },
+ {
+  "foco": "Manejo de redes",
+  "publish_at": "2027-01-04T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -13,18 +36,18 @@
   ],
   "caption": "Datita que sirve, guach 🤙\n\nDos reels que manejamos. Uno llegó a 723 mil vistas y trajo 193 seguidores. El otro hizo 56 mil y trajo 822.\n\nEl grande tuvo el 96% de sus vistas en Facebook. Al chico lo miraron más tiempo, lo guardaron y se lo mandaron a un amigo.\n\nAntes de mirar cuántos lo vieron, mirá qué hicieron después. De eso se trata la estrategia, y es lo que hacemos en SOBRA.\n\n¿Querés que veamos tus números? Escribinos REDES.",
   "alt": [
-   "Más vistas no siempre son más seguidores. Surfista caminando con la tabla en la cabeza.",
-   "Este reel la rompió: 723.382 vistas y 193 seguidores nuevos, con la captura de estadísticas.",
-   "Este parecía chiquito: 56.163 vistas y 822 seguidores nuevos, con la captura de estadísticas.",
-   "Qué tuvo de distinto: 23 segundos contra 14, 296 compartidos contra 58, 355 guardados contra 111.",
-   "Las vistas son lindas, la estrategia es otra cosa. Dos surfistas entrando al mar."
+   "MÁS vistas no siempre son MÁS seguidores. datita real, de dos reels nuestros. vistas. seguidores nuevos",
+   "Este reel la rompió. 723.382. vistas. Y trajo 193 seguidores nuevos",
+   "Este parecía chiquito. 56.163. vistas. Y trajo 822 seguidores nuevos",
+   "¿Qué tuvo de distinto? En gris, el de 723 mil vistas. En blanco, el de 56 mil. Y ojo: el 96% de las vistas del grande fue en Facebook.",
+   "Las vistas son lindas La estrategia es otra cosa. En SOBRA definimos qué decir, a quién y qué queremos que haga después. Compartí y guardá esta datita que sirve, guach"
   ],
   "estado": "propuesta, sin aprobar",
   "titulo": "Vistas y seguidores"
  },
  {
   "foco": "E-commerce",
-  "publish_at": "2027-01-04T20:00:00",
+  "publish_at": "2027-01-06T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -36,18 +59,41 @@
   ],
   "caption": "Vos en el agua, la tienda vendiendo 🌊\n\nEn seis meses se hicieron 181,5 millones de compras online en Argentina, un 21% más que el año anterior. La gente ya compra así.\n\nHacemos tiendas que manejás vos: stock, pedidos, envíos y pagos en un mismo panel. Y con el botón de arrepentimiento, que es obligatorio.\n\nEscribinos TIENDA y te contamos qué incluye.\n\nDato: CACE, Mid Term 2026.",
   "alt": [
-   "Tu tienda vende mientras vos estás en el agua. Surfista esperando la ola.",
-   "181,5 millones de compras online en Argentina en seis meses, 21% más que el año anterior.",
-   "¿Tu tienda tiene este botón? Botón de arrepentimiento, obligatorio en Argentina.",
-   "Una tienda que manejás vos. Capturas de una web de reservas hecha por SOBRA.",
-   "Vos andá al agua. E-commerce desde USD 850. Surfista con tabla sobre las rocas."
+   "Tu tienda vende mientras vos estás en el agua. Entró un pedido Tabla larga, pago aprobado. Entró otro pedido Skate, listo para despachar",
+   "Los argentinos ya compran así. 181,5. millones de compras online en los primeros seis meses de 2026. Un 21% más que el año anterior. Fuente: CACE, estudio Mid Term 2026",
+   "¿Tu tienda tiene este botón? Es obligatorio en Argentina. Quien te compra online tiene 10 días corridos para arrepentirse. Fuente: argentina.gob.ar",
+   "Una tienda que manejás vos. Stock, pedidos y envíos en un panel. Pagos como Mercado Pago. Facturas, clientes y permisos del equipo. La tienda que hicimos para Albertito Calzados, en versión de prueba.",
+   "Vos andá al agua. La tienda la armamos nosotros. E-commerce desde USD 850. Escribinos tienda y te contamos qué incluye"
   ],
   "estado": "propuesta, sin aprobar",
   "titulo": "La tienda y el agua"
  },
  {
+  "foco": "Manejo de redes",
+  "publish_at": "2027-01-08T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/proceso-1.jpg",
+   "placas/proceso-2.jpg",
+   "placas/proceso-3.jpg",
+   "placas/proceso-4.jpg",
+   "placas/proceso-5.jpg"
+  ],
+  "caption": "El helado terminado lo muestran todos. El chocolate cayendo, casi nadie 🍫\n\nCon Mestura entramos a la fábrica y mostramos el camino: la fruta, la crema, el dulce, el cucurucho.\n\nSi tenés una heladería, una pastelería o cocinás lo que vendés, tu mejor contenido ya está pasando en tu cocina.\n\nEscribinos PROCESO y contanos qué hacés.",
+  "alt": [
+   "Mostrá cómo lo hacés. no solo cómo queda. Chocolate líquido cayendo en la máquina.",
+   "Primero, la fruta. Que se vea de qué está hecho. Sin eso, es un helado más. Bowl con pomelos, naranjas y frutillas.",
+   "Después, el momento. El dulce entrando en la crema. Ese segundo es el que se graba. Dulce mezclándose con la crema en un balde.",
+   "Y ahí sí, el helado. Cuando llega al cucurucho, ya lo querés probar. Cucurucho cargado con espátula.",
+   "¿Cocinás lo que vendés? Lo que a vos te parece normal es lo que da ganas de comprar. Escribinos PROCESO y contanos qué hacés. Textura de helado con chocolate."
+  ],
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Mostrá cómo lo hacés"
+ },
+ {
   "foco": "Sistemas a medida",
-  "publish_at": "2027-01-06T20:00:00",
+  "publish_at": "2027-01-10T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -59,42 +105,42 @@
   ],
   "caption": "Nadie surfea cómodo con una tabla prestada.\n\nCon tu negocio pasa lo mismo: el stock en un cuaderno, las ventas en un Excel, los pedidos en WhatsApp y el resto en tu cabeza.\n\nY ojo con esto: desde octubre, si atendés por WhatsApp con un bot o un sistema, Meta cobra las respuestas a partir de la 1.001 de cada mes. En la app gratuita no cambia nada.\n\nHacemos sistemas a medida: primero charlamos, vemos qué se te escapa y después lo armamos.\n\nEscribinos SISTEMA y contanos cómo trabajás.",
   "alt": [
-   "Una buena tabla se hace a medida, tu sistema también. Artesano dando forma a una tabla.",
-   "¿Dónde está tu negocio hoy? Stock en un cuaderno, ventas en un Excel, pedidos en WhatsApp, el resto en tu cabeza.",
-   "WhatsApp cambió otra vez: desde el mensaje 1.001 de cada mes Meta cobra por responder, solo en la API.",
-   "Todo en una pantalla. Capturas de un sistema de gestión hecho por SOBRA con números de ejemplo.",
-   "Primero charlamos, después lo armamos. Sistemas a medida desde USD 2.400."
+   "Una buena tabla se hace a medida. Tu sistema también. sistemas a medida",
+   "¿Dónde está tu negocio hoy? El stock, en un cuaderno. Las ventas, en un excel. Los pedidos, en whatsapp. Y el resto, en tu cabeza. y tu cabeza está en otra",
+   "WhatsApp cambió otra vez. 1.001. Desde ese mensaje, cada mes, Meta te cobra por responder. Los primeros 1.000 son gratis. Solo si usás la API: un bot o un sistema. En la app gratuita no cambia nada. Vigente desde el 1 de octubre de 2026. Fuente: Meta",
+   "Todo en una pantalla. Reservas, cobros, gastos y obras. Este lo hicimos nosotros. Los números son de ejemplo",
+   "Primero charlamos Después lo armamos. Vemos qué se te escapa hoy y qué conviene ordenar. Sistemas a medida desde USD 2.400. Escribinos sistema y contanos cómo trabajás"
   ],
   "estado": "propuesta, sin aprobar",
   "titulo": "Tu sistema a medida"
  },
  {
   "foco": "Manejo de redes",
-  "titulo": "Sr. Instagram",
-  "publish_at": "2027-01-08T20:00:00",
+  "publish_at": "2027-01-12T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
-   "placas/instagram-1.jpg",
-   "placas/instagram-2.jpg",
-   "placas/instagram-3.jpg",
-   "placas/instagram-4.jpg",
-   "placas/instagram-5.jpg"
+   "placas/foto-1.jpg",
+   "placas/foto-2.jpg",
+   "placas/foto-3.jpg",
+   "placas/foto-4.jpg",
+   "placas/foto-5.jpg"
   ],
-  "caption": "Nos vas a marear, Sr. Instagram 😵‍💫\n\nTres cambios de este año que te conviene saber:\n\n1. Si tu cuenta sube sobre todo posts de otros, ya no la recomienda a quien no te sigue.\n2. Si hacés algo realista con IA, va con etiqueta. Sin ella no lo recomienda. Ponerla no te baja el alcance.\n3. Tenés 15 minutos para corregir una historia ya subida.\n\nLo que sigue funcionando es mostrar lo tuyo. ¿Te ayudamos a contarlo? Escribinos REDES.",
+  "caption": "Si te dio hambre, la foto funciona 🍦\n\nHelados, café y pastelería que fotografiamos y filmamos para Mestura.\n\nMisma luz, mismo fondo y bien de cerca, para que se vean la miga, el relleno y el chocolate.\n\n¿Tu producto se ve tan rico como es? Escribinos FOTOS.",
   "alt": [
-   "Nos vas a marear, Sr. Instagram. Surfista caminando al atardecer.",
-   "Si copiás, no te muestra: las cuentas que suben sobre todo posts ajenos ya no se recomiendan.",
-   "¿Usás IA? Avisá: el contenido realista hecho con IA va con etiqueta.",
-   "¿Le pifiaste a la historia? 15 minutos para corregirla.",
-   "Lo que sirve no cambió: mostrar lo tuyo."
+   "¿Te dio hambre? entonces la foto funciona. Paleta de pistacho sobre mármol.",
+   "Misma luz, mismo fondo. Así tus fotos parecen de una marca, no de cinco distintas. Tres paletas sobre mármol.",
+   "El café, en la mesa. Con las manos, la cuchara y algo rico al lado. Café con leche y galleta servidos en la mesa.",
+   "La pastelería, de cerca. Que se vean la miga, el relleno y el chocolate. Tres galletas gigantes con chocolate.",
+   "¿Tu producto se ve tan rico como es? Si no, lo fotografiamos. Escribinos FOTOS y contanos qué hacés. Torta red velvet en el café."
   ],
-  "estado": "propuesta, sin aprobar"
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Fotoproducto"
  },
  {
   "foco": "E-commerce y webs",
   "titulo": "¿Cuánto sale una web?",
-  "publish_at": "2027-01-10T20:00:00",
+  "publish_at": "2027-01-14T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -106,41 +152,64 @@
   ],
   "caption": "¿Cuánto sale una web? Te lo decimos sin dar vueltas 🚐\n\nLanding, desde USD 250.\nWeb completa, desde USD 450.\nTienda online, desde USD 850.\n\n¿Cuál es la tuya? Depende de qué necesitás que haga la gente cuando entra.\n\nEscribinos WEB, contanos qué hacés y te decimos cuál conviene. Y si no necesitás una, también.",
   "alt": [
-   "¿Cuánto sale una web? Auto clásico con tablas en el techo.",
-   "Una landing, desde USD 250.",
-   "Una web completa, desde USD 450. Capturas de una web hecha por SOBRA.",
-   "Una tienda online, desde USD 850.",
-   "¿No sabés cuál es la tuya? Escribinos WEB."
+   "¿Cuánto sale una web? lo decimos sin dar vueltas",
+   "Una landing. desde USD. 250. Una sola página con un objetivo: que te escriban, reserven o se anoten.",
+   "Una web completa. desde USD. 450. Quién sos, qué hacés y cómo encontrarte. Una web que hicimos nosotros",
+   "Una tienda. desde USD. 850. Vendés online y manejás vos el stock, los pedidos, los envíos y los pagos.",
+   "¿No sabés cuál es la tuya? Contanos qué hacés y te decimos cuál conviene. Si no necesitás una, también te lo decimos. Escribinos web"
   ],
   "estado": "propuesta, sin aprobar"
  },
  {
-  "foco": "Sistemas a medida",
-  "titulo": "El bot de WhatsApp",
-  "publish_at": "2027-01-12T20:00:00",
+  "foco": "Manejo de redes",
+  "titulo": "Sr. Instagram",
+  "publish_at": "2027-01-16T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
-   "placas/bot-1.jpg",
-   "placas/bot-2.jpg",
-   "placas/bot-3.jpg",
-   "placas/bot-4.jpg",
-   "placas/bot-5.jpg"
+   "placas/instagram-1.jpg",
+   "placas/instagram-2.jpg",
+   "placas/instagram-3.jpg",
+   "placas/instagram-4.jpg",
+   "placas/instagram-5.jpg"
   ],
-  "caption": "¿WhatsApp contestando mientras vos no estás? Ya se puede 🤙\n\nMeta tiene un agente dentro de WhatsApp Business que funciona en Argentina. Responde con lo que vos le cargás.\n\nAhí está la trampa: si el precio que cargaste está viejo, contesta el viejo. Antes del bot va el orden.\n\nHacemos sistemas que juntan clientes, cobros y reservas en un solo lugar.\n\nEscribinos SISTEMA y contanos cómo trabajás.",
+  "caption": "Nos vas a marear, Sr. Instagram 😵‍💫\n\nTres cambios de este año que te conviene saber:\n\n1. Si tu cuenta sube sobre todo posts de otros, ya no la recomienda a quien no te sigue.\n2. Si hacés algo realista con IA, va con etiqueta. Sin ella no lo recomienda. Ponerla no te baja el alcance.\n3. Tenés 15 minutos para corregir una historia ya subida.\n\nLo que sigue funcionando es mostrar lo tuyo. ¿Te ayudamos a contarlo? Escribinos REDES.",
   "alt": [
-   "¿Y si WhatsApp contesta mientras vos no estás?",
-   "Meta sacó un agente en WhatsApp Business que ya funciona en Argentina.",
-   "Pero ojo con qué le cargás: si el precio está viejo, responde el viejo.",
-   "Primero, el orden. Capturas de un sistema hecho por SOBRA con números de ejemplo.",
-   "Vos ocupate de lo que te gusta. Escribinos SISTEMA."
+   "Nos vas a marear, Sr. Instagram. otra vez cambió todo",
+   "Si copiás, no te muestra. Si tu cuenta sube sobre todo posts ajenos, Instagram ya no la recomienda a quien no te sigue. Desde el 30 de abril de 2026. Fuente: Instagram",
+   "¿Usás IA? Avisá. Un video o una foto que parece real y está hecho con IA va con etiqueta. Sin ella, Instagram no lo recomienda. Ponerla no te baja el alcance. Desde el 2 de diciembre de 2026. Fuente: Instagram",
+   "¿Le pifiaste a la historia? 15. minutos para corregirla. Cambiás texto, música y stickers. La foto y el video, no.",
+   "Lo que sirve no cambió: mostrar lo tuyo. Tu trabajo, tu cara, tus números, tu historia. Nosotros te ayudamos a contarlo. Compartí y guardá esta datita que sirve, guach"
   ],
   "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Manejo de redes",
+  "publish_at": "2027-01-18T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/campana-1.jpg",
+   "placas/campana-2.jpg",
+   "placas/campana-3.jpg",
+   "placas/campana-4.jpg",
+   "placas/campana-5.jpg"
+  ],
+  "caption": "Así se ve una campaña por dentro 👀\n\nPiezas que hicimos para Mestura, una heladería. Cada sabor con su idea, historias que preguntan y posts que piden una sola cosa.\n\nPensamos la idea, sacamos las fotos y diseñamos cada pieza.\n\nEscribinos CAMPAÑA y contanos qué vendés.",
+  "alt": [
+   "Así se ve una campaña. hecha para Mestura, una heladería. Tres piezas de campaña de Mestura.",
+   "Una idea por sabor. Una foto que da ganas y la palabra justa: irresistible. Pieza Super Dulce de Leche.",
+   "Las historias preguntan. ¿Medialuna o galleta? Contestar te lleva un segundo. Dos historias de Mestura.",
+   "Cada pieza pide una cosa. Compartilo. Mandáselo a un amigo. Si le pedís todo junto, la gente no hace nada. Dos posts de Mestura.",
+   "¿Armamos la tuya? Pensamos la idea, sacamos las fotos y diseñamos cada pieza. Escribinos CAMPAÑA y contanos qué vendés. Espátula con helado de maracuyá."
+  ],
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Una campaña por dentro"
  },
  {
   "foco": "Presentación",
   "titulo": "Quién soy",
-  "publish_at": "2027-01-14T20:00:00",
+  "publish_at": "2027-01-20T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -152,41 +221,18 @@
   ],
   "caption": "Hola, soy Valentín 🤙\n\nSoy el que está atrás de SOBRA. Estudié marketing y publicidad, y me gusta viajar.\n\n[Acá va tu historia, con tus palabras]\n\nHoy en SOBRA somos un equipo y ya hicimos más de 50 webs y sistemas.\n\n¿Nos conocemos? Escribinos HOLA.",
   "alt": [
-   "Hola, soy Valentín",
-   "Estudié marketing y me gusta viajar Soy licenciado en marketing y publicidad. Trabajo con la compu, desde donde esté.",
-   "Así empezó todo Acá va tu historia, con tus palabras. La armo con lo que me contestes.",
-   "Hoy somos un equipo +50 webs y sistemas hechos Diseñadores, programadores, creadores de contenido, fotógrafos y filmmakers.",
-   "Trabajar con nosotros arranca con una charla Primero entendemos tu marca. Después la hacemos realidad. Y te acompañamos en cada paso. ¿Nos conocemos? Escribinos hola"
+   "Hola, soy Valentín. el que está atrás de SOBRA",
+   "Estudié marketing y me gusta viajar. Soy licenciado en marketing y publicidad. Trabajo con la compu, desde donde esté.",
+   "Así empezó todo. Acá va tu historia, con tus palabras. La armo con lo que me contestes.",
+   "Hoy somos un equipo. +50. webs y sistemas hechos. Diseñadores, programadores, creadores de contenido, fotógrafos y filmmakers.",
+   "Trabajar con nosotros arranca con una charla. Primero entendemos tu marca. Después la hacemos realidad. Y te acompañamos en cada paso. ¿Nos conocemos? Escribinos hola"
   ],
   "estado": "borrador, falta la historia y las fotos de Valentín"
  },
  {
-  "foco": "Manejo de redes",
-  "titulo": "Seis reels nuestros",
-  "publish_at": "2027-01-16T20:00:00",
-  "timezone": "America/Argentina/Buenos_Aires",
-  "content_type": "CAROUSEL",
-  "imagenes": [
-   "placas/seis-1.jpg",
-   "placas/seis-2.jpg",
-   "placas/seis-3.jpg",
-   "placas/seis-4.jpg",
-   "placas/seis-5.jpg"
-  ],
-  "caption": "Seis reels que manejamos. 4,2 millones de vistas. Y uno que no anduvo 🤷\n\nEl que más gente trajo sumó 2.165 seguidores, y 9 de cada 10 vistas fueron en Facebook. El que más enganchó tuvo muchas menos vistas, pero lo miraron 25 segundos en promedio. Y hubo uno que trajo 41.\n\nLos miramos todos, también los que no funcionan. De ahí sale lo que hacemos el mes siguiente.\n\n¿Querés que miremos los tuyos? Escribinos REDES.",
-  "alt": [
-   "Seis reels 4,2 millones de vistas",
-   "El que más gente trajo 2.165 seguidores nuevos Tuvo 3.177.384 vistas. Ojo: 9 de cada 10 fueron en Facebook. Por eso publicamos en los dos lados.",
-   "El que más enganchó 25 segundos promedio mirándolo Tuvo 142.497 vistas, muchas menos que el grande. Pero fue el que la gente miró más tiempo.",
-   "Y el que no anduvo 41 seguidores nuevos 43.656 vistas, por debajo de lo normal de la cuenta. También los miramos: de ahí sale qué cambiar el mes que viene.",
-   "Entre los seis +3.700 seguidores nuevos ¿Querés que miremos los tuyos? Escribinos redes"
-  ],
-  "estado": "propuesta, sin aprobar"
- },
- {
   "foco": "E-commerce",
   "titulo": "El carrito abandonado",
-  "publish_at": "2027-01-18T20:00:00",
+  "publish_at": "2027-01-22T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -198,18 +244,87 @@
   ],
   "caption": "Llenaste un carrito, viste el envío y cerraste todo. Sí, vos también 😅\n\n7 de cada 10 carritos quedan sin comprar. Y 4 de cada 10 personas dejaron una compra porque los costos extra eran muy altos.\n\nHacé la prueba: entrá a tu tienda desde el celular y fijate en qué momento aparece el envío.\n\nEscribinos TIENDA y la miramos juntos.\n\nDatos: Baymard Institute, 2026.",
   "alt": [
-   "Llenaron el carrito y se fueron",
-   "De cada 10 carritos 7 quedan sin comprar Es el promedio de 50 estudios distintos. Fuente: Baymard Institute, 2026",
-   "¿Y por qué se van? 40% dejó una compra porque los costos extra eran muy altos. El envío, los impuestos o algún cargo sorpresa al final. Fuente: Baymard Institute, 2026",
-   "Hacé la prueba hoy Entrá a tu tienda desde el celular. Comprá algo, como si fueras un cliente. ¿Cuándo viste cuánto sale el envío? Si fue en el último paso, ahí hay ventas para recuperar.",
-   "Una tienda clara vende más tranquila La armamos con envíos por Andreani o Correo Argentino y pagos como Mercado Pago, desde USD 850. Escribinos tienda y la miramos juntos"
+   "Llenaron el carrito y se fueron. sí, vos también lo hiciste",
+   "De cada 10 carritos. 7. quedan sin comprar. Es el promedio de 50 estudios distintos. Fuente: Baymard Institute, 2026",
+   "¿Y por qué se van? 40%. dejó una compra porque los costos extra eran muy altos. El envío, los impuestos o algún cargo sorpresa al final. Fuente: Baymard Institute, 2026",
+   "Hacé la prueba hoy. Entrá a tu tienda desde el celular. Comprá algo, como si fueras un cliente. ¿Cuándo viste cuánto sale el envío? Si fue en el último paso, ahí hay ventas para recuperar.",
+   "Una tienda clara vende más tranquila. La armamos con envíos por Andreani o Correo Argentino y pagos como Mercado Pago, desde USD 850. Escribinos tienda y la miramos juntos"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Sistemas a medida",
+  "titulo": "El bot de WhatsApp",
+  "publish_at": "2027-01-24T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/bot-1.jpg",
+   "placas/bot-2.jpg",
+   "placas/bot-3.jpg",
+   "placas/bot-4.jpg",
+   "placas/bot-5.jpg"
+  ],
+  "caption": "¿WhatsApp contestando mientras vos no estás? Ya se puede 🤙\n\nMeta tiene un agente dentro de WhatsApp Business que funciona en Argentina. Responde con lo que vos le cargás.\n\nAhí está la trampa: si el precio que cargaste está viejo, contesta el viejo. Antes del bot va el orden.\n\nHacemos sistemas que juntan clientes, cobros y reservas en un solo lugar.\n\nEscribinos SISTEMA y contanos cómo trabajás.",
+  "alt": [
+   "¿Y si WhatsApp contesta mientras vos no estás? Hola, ¿están abiertos? ¡Hola! Sí, hasta las 20:00 🤙. ¿Hacen envíos? Sí, a todo el país. ¿A dónde?",
+   "Meta sacó un agente. Está en WhatsApp Business y ya funciona en Argentina. Responde preguntas con la información que vos le cargás de tu negocio.",
+   "Pero ojo con qué le cargás. ¿Cuánto sale? Lo mismo que en marzo. ¿Tienen en azul? Eso no lo sé. Si el precio está viejo, responde el viejo. Si falta un dato, no lo sabe. El bot es tan bueno como la información que tiene atrás.",
+   "Primero, el orden. Un sistema junta en un lugar clientes, cobros y reservas. Uno que hicimos nosotros, con números de ejemplo",
+   "Vos ocupate de lo que te gusta. Del resto charlamos nosotros. Escribinos sistema y contanos cómo trabajás"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "E-commerce y webs",
+  "publish_at": "2027-01-26T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/paginas-1.jpg",
+   "placas/paginas-2.jpg",
+   "placas/paginas-3.jpg",
+   "placas/paginas-4.jpg",
+   "placas/paginas-5.jpg"
+  ],
+  "caption": "Cuatro páginas, cuatro negocios distintos 💻\n\nAlbertito Calzados: una tienda online, hoy en versión de prueba.\nLos Crispines: el huésped elige fechas, ve el precio y reserva.\nOrnella Tumini y Animal Breathwork: entrás y enseguida sabés quién es y qué hace.\n\n¿La próxima es la tuya? Escribinos WEB.",
+  "alt": [
+   "Estas páginas las hicimos nosotros. Cuatro páginas web hechas por SOBRA.",
+   "Una que vende. Albertito Calzados. Buscás, elegís el talle y pagás. Hoy está en versión de prueba. Tienda de Albertito Calzados.",
+   "Una que reserva. Los Crispines. El huésped elige las fechas, ve el precio y reserva solo. Web de reservas de Los Crispines.",
+   "Dos que te presentan. Ornella Tumini. sus viajes. Animal Breathwork. sus experiencias. Entrás y enseguida sabés quién es y qué hace. Webs de Ornella Tumini y Animal Breathwork.",
+   "Y acá va la tuya. Landing desde USD 250 Web desde USD 450 Tienda desde USD 850. Escribinos WEB y contanos qué hacés. Dibujo de una página vacía."
+  ],
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Páginas que hicimos"
+ },
+ {
+  "foco": "Manejo de redes",
+  "titulo": "Seis reels nuestros",
+  "publish_at": "2027-01-28T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/seis-1.jpg",
+   "placas/seis-2.jpg",
+   "placas/seis-3.jpg",
+   "placas/seis-4.jpg",
+   "placas/seis-5.jpg"
+  ],
+  "caption": "Seis reels que manejamos. 4,2 millones de vistas. Y uno que no anduvo 🤷\n\nEl que más gente trajo sumó 2.165 seguidores, y 9 de cada 10 vistas fueron en Facebook. El que más enganchó tuvo muchas menos vistas, pero lo miraron 25 segundos en promedio. Y hubo uno que trajo 41.\n\nLos miramos todos, también los que no funcionan. De ahí sale lo que hacemos el mes siguiente.\n\n¿Querés que miremos los tuyos? Escribinos REDES.",
+  "alt": [
+   "Seis reels 4,2 millones de vistas. y uno que no anduvo tan bien",
+   "El que más gente trajo. 2.165. seguidores nuevos. Tuvo 3.177.384 vistas. Ojo: 9 de cada 10 fueron en Facebook. Por eso publicamos en los dos lados.",
+   "El que más enganchó. 25. segundos promedio mirándolo. Tuvo 142.497 vistas, muchas menos que el grande. Pero fue el que la gente miró más tiempo.",
+   "Y el que no anduvo. 41. seguidores nuevos. 43.656 vistas, por debajo de lo normal de la cuenta. También los miramos: de ahí sale qué cambiar el mes que viene.",
+   "Entre los seis. +3.700. seguidores nuevos. Lo que trajo cada reel. ¿Querés que miremos los tuyos? Escribinos redes"
   ],
   "estado": "propuesta, sin aprobar"
  },
  {
   "foco": "Sistemas a medida",
   "titulo": "La planilla te quedó chica",
-  "publish_at": "2027-01-20T20:00:00",
+  "publish_at": "2027-01-30T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -221,87 +336,18 @@
   ],
   "caption": "Ventas final. Ventas final 2. Ventas final ahora sí 🫠\n\nTres señales de que la planilla ya te quedó chica:\n1. Hay más de una versión.\n2. La entiende una sola persona.\n3. Te enterás tarde de lo que falta.\n\nSi te pasa alguna, charlemos. Armamos el sistema según cómo trabajás.\n\nEscribinos SISTEMA y contanos cuál te pasa.",
   "alt": [
-   "¿La planilla ya te quedó chica?",
-   "1 Hay dos versiones Ventas final. Ventas final 2. Ventas final ahora sí.",
-   "2 La entiende una persona Y si esa persona se va de vacaciones, el negocio también.",
-   "3 Te enterás tarde Del stock que faltaba. Del cobro que nadie hizo.",
-   "Un sistema se arma según cómo trabajás Nos juntamos, vemos los puntos flojos y elegimos los módulos: cuentas, empleados, compras, ventas o envíos. Escribinos sistema y contanos cuál te pasa"
-  ],
-  "estado": "propuesta, sin aprobar"
- },
- {
-  "foco": "Manejo de redes",
-  "titulo": "Instagram en Google",
-  "publish_at": "2027-01-22T20:00:00",
-  "timezone": "America/Argentina/Buenos_Aires",
-  "content_type": "CAROUSEL",
-  "imagenes": [
-   "placas/google-1.jpg",
-   "placas/google-2.jpg",
-   "placas/google-3.jpg",
-   "placas/google-4.jpg",
-   "placas/google-5.jpg"
-  ],
-  "caption": "Lo que subís a Instagram también puede salir en Google 👀\n\nPasa desde julio de 2025, con las fotos y los reels públicos de las cuentas profesionales. Las historias y los mensajes privados no salen.\n\nEntonces, en vez de \"nuevo día, nuevas energías\", escribí qué hacés, dónde y para quién.\n\nCompartí y guardá esta datita que sirve, guach.",
-  "alt": [
-   "Tus posts de Instagram también salen en Google",
-   "Pasa desde julio de 2025 Google puede mostrar las fotos y los reels públicos de las cuentas profesionales. Incluso los que subiste desde enero de 2020.",
-   "Lo que no sale Tus historias. Tus mensajes privados. Las cuentas privadas o personales.",
-   "Escribí para que te encuentren Decí qué hacés, dónde y para quién.",
-   "Tu Instagram también es tu vidriera Definimos con vos qué decir y cómo decirlo, para que te encuentren y te reconozcan. Compartí y guardá esta datita que sirve, guach"
-  ],
-  "estado": "propuesta, sin aprobar"
- },
- {
-  "foco": "E-commerce y webs",
-  "titulo": "Tu web en el celular",
-  "publish_at": "2027-01-24T20:00:00",
-  "timezone": "America/Argentina/Buenos_Aires",
-  "content_type": "CAROUSEL",
-  "imagenes": [
-   "placas/celular-1.jpg",
-   "placas/celular-2.jpg",
-   "placas/celular-3.jpg",
-   "placas/celular-4.jpg",
-   "placas/celular-5.jpg"
-  ],
-  "caption": "Agarrá el celu y entrá a tu web. Ahora 📱\n\nEl 93,4% de las compras del último Hot Sale se hizo desde el celular. Si ahí cuesta leerla o tarda en cargar, la gente se va.\n\nCada web que hacemos se piensa primero para el celular.\n\nEscribinos WEB y la miramos juntos.\n\nDatos: CACE, Hot Sale 2026, y Deloitte para Google, 2020.",
-  "alt": [
-   "¿Miraste tu web en el celular?",
-   "Tus clientes sí 93,4% de las compras del Hot Sale 2026 se hicieron desde el celular. Fuente: CACE, balance Hot Sale 2026",
-   "Y no les gusta esperar 0,1 segundos más rápido en el celular y un 8,4% más de visitas terminó en compra. Fuente: Deloitte para Google, 37 marcas de Europa y EE. UU., 2020",
-   "Primero, el pulgar Pensamos cada web para el celular.",
-   "Agarrá el celu y probala Si te cuesta leerla, encontrar el botón o esperar que cargue, a tus clientes también. Escribinos web y la miramos juntos"
-  ],
-  "estado": "propuesta, sin aprobar"
- },
- {
-  "foco": "Sistemas a medida",
-  "titulo": "La reserva de las 3 AM",
-  "publish_at": "2027-01-26T20:00:00",
-  "timezone": "America/Argentina/Buenos_Aires",
-  "content_type": "CAROUSEL",
-  "imagenes": [
-   "placas/reserva-1.jpg",
-   "placas/reserva-2.jpg",
-   "placas/reserva-3.jpg",
-   "placas/reserva-4.jpg",
-   "placas/reserva-5.jpg"
-  ],
-  "caption": "3 de la mañana. Alguien quiere reservar y vos, por suerte, dormís 😴\n\nPara Los Crispines, un alojamiento en Añelo, hicimos la web donde el huésped elige las fechas, ve el precio y reserva. Y también el sistema para ordenar calendario, cobros, gastos y obras.\n\n¿Qué parte de tu negocio depende de que estés despierto?\n\nEscribinos SISTEMA y contanos.",
-  "alt": [
-   "Alguien quiere reservar a las 3 de la mañana",
-   "Entra a la web y reserva solo Mira las fotos, elige las fechas, ve el precio y listo. Los Crispines, alojamiento en Añelo, Neuquén",
-   "A la mañana, todo ordenado Calendario, cobros, gastos y obras en el mismo sistema. También lo hicimos nosotros. Los números son de ejemplo",
-   "¿Cómo se arma? Charlamos cómo trabajás. Buscamos los puntos flojos. Lo diseñamos y lo ves antes de programar. Lo ponemos en línea y lo probamos.",
-   "Que tu negocio no dependa de tu sueño Reservas, stock o cobros: lo armamos a medida. Escribinos sistema y contanos qué hacés"
+   "¿La planilla ya te quedó chica? tres señales",
+   "1. Hay dos versiones. ¿Cuál es la buena?",
+   "2. La entiende una persona. Y si esa persona se va de vacaciones, el negocio también.",
+   "3. Te enterás tarde. Del stock que faltaba. Del cobro que nadie hizo.",
+   "Un sistema se arma según cómo trabajás. Nos juntamos, vemos los puntos flojos y elegimos los módulos: cuentas, empleados, compras, ventas o envíos. Escribinos sistema y contanos cuál te pasa"
   ],
   "estado": "propuesta, sin aprobar"
  },
  {
   "foco": "Manejo de redes",
   "titulo": "Qué hace el de las redes",
-  "publish_at": "2027-01-28T20:00:00",
+  "publish_at": "2027-02-01T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -313,18 +359,87 @@
   ],
   "caption": "\"Vos subís fotitos, ¿no?\" No 😂\n\nPrimero se piensa: qué decir, a quién y con qué tono. Después se hace: guiones, posts, historias. Y siempre se mira: qué guardaron, qué compartieron, cuántos escribieron.\n\nTrabajamos mucho con panaderías, heladerías y negocios que elaboran lo que venden.\n\nEscribinos REDES.",
   "alt": [
-   "¿Qué hace el que te maneja las redes?",
-   "Primero, pensar Qué decir, a quién y con qué tono. Qué se publica cada semana y por qué. Eso es la estrategia. Va antes que la cámara.",
-   "Después, hacer 4 guiones de reels. 2 posts. 8 historias. Cada mes, en el plan Presencia: USD 250. No incluye grabar ni editar los reels. Con los 4 reels editados: USD 500.",
-   "Y siempre, mirar Qué guardan y qué comparten. Qué contenido trajo gente nueva. Cuántos te escribieron. Lo que funcionó se repite. Lo que no, se cambia.",
-   "Vos hacé lo tuyo Nosotros lo contamos Trabajamos mucho con panaderías, heladerías y negocios que elaboran lo que venden. Escribinos redes"
+   "¿Qué hace el que te maneja las redes? no, no es subir fotitos",
+   "Primero, pensar. Qué decir, a quién y con qué tono. Qué se publica cada semana y por qué. Eso es la estrategia. Va antes que la cámara.",
+   "Después, hacer. 4 guiones de reels. 2 posts. 8 historias. Cada mes, en el plan Presencia: USD 250. No incluye grabar ni editar los reels. Con los 4 reels editados: USD 500.",
+   "Y siempre, mirar. Qué guardan y qué comparten. Qué contenido trajo gente nueva. Cuántos te escribieron. Lo que funcionó se repite. Lo que no, se cambia.",
+   "Vos hacé lo tuyo Nosotros lo contamos. Trabajamos mucho con panaderías, heladerías y negocios que elaboran lo que venden. Escribinos redes"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "E-commerce y webs",
+  "titulo": "Tu web en el celular",
+  "publish_at": "2027-02-03T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/celular-1.jpg",
+   "placas/celular-2.jpg",
+   "placas/celular-3.jpg",
+   "placas/celular-4.jpg",
+   "placas/celular-5.jpg"
+  ],
+  "caption": "Agarrá el celu y entrá a tu web. Ahora 📱\n\nEl 93,4% de las compras del último Hot Sale se hizo desde el celular. Si ahí cuesta leerla o tarda en cargar, la gente se va.\n\nCada web que hacemos se piensa primero para el celular.\n\nEscribinos WEB y la miramos juntos.\n\nDatos: CACE, Hot Sale 2026, y Deloitte para Google, 2020.",
+  "alt": [
+   "¿Miraste tu web en el celular? ¿así se ve?",
+   "Tus clientes sí. 93,4%. de las compras del Hot Sale 2026 se hicieron desde el celular. Fuente: CACE, balance Hot Sale 2026",
+   "Y no les gusta esperar. 0,1. segundos más rápido en el celular. y un 8,4% más de visitas terminó en compra. Fuente: Deloitte para Google, 37 marcas de Europa y EE. UU., 2020",
+   "Primero, el pulgar. Pensamos cada web para el celular.",
+   "Agarrá el celu y probala. Si te cuesta leerla, encontrar el botón o esperar que cargue, a tus clientes también. Escribinos web y la miramos juntos"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Sistemas a medida",
+  "titulo": "La reserva de las 3 AM",
+  "publish_at": "2027-02-05T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/reserva-1.jpg",
+   "placas/reserva-2.jpg",
+   "placas/reserva-3.jpg",
+   "placas/reserva-4.jpg",
+   "placas/reserva-5.jpg"
+  ],
+  "caption": "3 de la mañana. Alguien quiere reservar y vos, por suerte, dormís 😴\n\nPara Los Crispines, un alojamiento en Añelo, hicimos la web donde el huésped elige las fechas, ve el precio y reserva. Y también el sistema para ordenar calendario, cobros, gastos y obras.\n\n¿Qué parte de tu negocio depende de que estés despierto?\n\nEscribinos SISTEMA y contanos.",
+  "alt": [
+   "Alguien quiere reservar a las 3 de la mañana. y vos, por suerte, dormís",
+   "Entra a la web y reserva solo. Mira las fotos, elige las fechas, ve el precio y listo. Los Crispines, alojamiento en Añelo, Neuquén",
+   "A la mañana, todo ordenado. Calendario, cobros, gastos y obras en el mismo sistema. También lo hicimos nosotros. Los números son de ejemplo",
+   "¿Cómo se arma?",
+   "Que tu negocio no dependa de tu sueño. Reservas, stock o cobros: lo armamos a medida. Escribinos sistema y contanos qué hacés"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Manejo de redes",
+  "titulo": "Instagram en Google",
+  "publish_at": "2027-02-07T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/google-1.jpg",
+   "placas/google-2.jpg",
+   "placas/google-3.jpg",
+   "placas/google-4.jpg",
+   "placas/google-5.jpg"
+  ],
+  "caption": "Lo que subís a Instagram también puede salir en Google 👀\n\nPasa desde julio de 2025, con las fotos y los reels públicos de las cuentas profesionales. Las historias y los mensajes privados no salen.\n\nEntonces, en vez de \"nuevo día, nuevas energías\", escribí qué hacés, dónde y para quién.\n\nCompartí y guardá esta datita que sirve, guach.",
+  "alt": [
+   "Tus posts de Instagram también salen en Google. sí, los tuyos",
+   "Pasa desde julio de 2025. Google puede mostrar las fotos y los reels públicos de las cuentas profesionales. Incluso los que subiste desde enero de 2020.",
+   "Lo que no sale. Tus historias. Tus mensajes privados. Las cuentas privadas o personales.",
+   "Escribí para que te encuentren. Decí qué hacés, dónde y para quién.",
+   "Tu Instagram también es tu vidriera. Definimos con vos qué decir y cómo decirlo, para que te encuentren y te reconozcan. Compartí y guardá esta datita que sirve, guach"
   ],
   "estado": "propuesta, sin aprobar"
  },
  {
   "foco": "E-commerce",
   "titulo": "Vender desde el interior",
-  "publish_at": "2027-01-30T20:00:00",
+  "publish_at": "2027-02-09T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
   "imagenes": [
@@ -336,12 +451,35 @@
   ],
   "caption": "¿Vender online es cosa de Buenos Aires? No 🙅\n\nEl 61% de los que compraron online por primera vez en 2026 vive en el interior.\n\nNosotros también somos del interior: Villa Mercedes, San Luis. Y desde acá ya hicimos más de 50 webs y sistemas.\n\nEscribinos TIENDA y arrancamos.\n\nDatos: CACE, Mid Term 2026.",
   "alt": [
-   "¿Vender online es cosa de Buenos Aires?",
-   "Los que recién empiezan 61% de los que compraron online por primera vez en 2026 vive en el interior. Fuente: CACE, Mid Term 2026",
-   "Ya compra casi todo el país 85% de los argentinos compró online en el último año. Fuente: CACE, Mid Term 2026",
-   "Nosotros también somos del interior +50 webs y sistemas hechos desde Villa Mercedes, San Luis.",
-   "Tu local está en un lugar Tu tienda, en todos Despachás por Andreani o Correo Argentino y manejás todo desde un panel. Escribinos tienda y arrancamos"
+   "¿Vender online es cosa de Buenos Aires? spoiler: no. sale de Villa Mercedes",
+   "Los que recién empiezan. 61%. de los que compraron online por primera vez en 2026 vive en el interior. Fuente: CACE, Mid Term 2026",
+   "Ya compra casi todo el país. 85%. de los argentinos compró online en el último año. Fuente: CACE, Mid Term 2026",
+   "Nosotros también somos del interior. +50. webs y sistemas hechos desde Villa Mercedes, San Luis.",
+   "Tu local está en un lugar Tu tienda, en todos. Despachás por Andreani o Correo Argentino y manejás todo desde un panel. Escribinos tienda y arrancamos"
   ],
   "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Sistemas a medida",
+  "publish_at": "2027-02-11T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/obra-1.jpg",
+   "placas/obra-2.jpg",
+   "placas/obra-3.jpg",
+   "placas/obra-4.jpg",
+   "placas/obra-5.jpg"
+  ],
+  "caption": "¿Cuánto llevás gastado en la obra? ¿Quién te debe? ¿Qué falta comprar? 🏗️\n\nSi para contestar tenés que llamar a tres personas, te falta un sistema.\n\nPrimero charlamos cómo trabajás. Después lo diseñamos y lo ves antes de programar. Igual que un plano.\n\nEscribinos SISTEMA y contanos qué construís.",
+  "alt": [
+   "Toda la obra, en un sistema. gastos. cobros. avance de obra",
+   "¿Lo sabés ahora? ¿Cuánto llevás gastado? ¿Quién te debe? ¿Qué materiales faltan? sin llamar a nadie",
+   "La obra, ordenada en tu compu. obras. cobros. gastos. lo que falta cobrar. Sistema hecho por nosotros, números de ejemplo",
+   "Primero, el plano. Charlamos cómo trabajás. Lo diseñamos. Lo ves antes de programar. Lo ponemos en línea y lo probamos. Igual que una casa.",
+   "Vos mirá el viento La obra la mira el sistema. Sistemas a medida desde USD 2.400. Escribinos sistema y contanos qué construís"
+  ],
+  "estado": "propuesta, sin aprobar",
+  "titulo": "Toda la obra, en un sistema"
  }
 ]
