@@ -136,5 +136,212 @@
    "Vos ocupate de lo que te gusta. Escribinos SISTEMA."
   ],
   "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Presentación",
+  "titulo": "Quién soy",
+  "publish_at": "2027-01-14T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/hola-1.jpg",
+   "placas/hola-2.jpg",
+   "placas/hola-3.jpg",
+   "placas/hola-4.jpg",
+   "placas/hola-5.jpg"
+  ],
+  "caption": "Hola, soy Valentín 🤙\n\nSoy el que está atrás de SOBRA. Estudié marketing y publicidad, y me gusta viajar.\n\n[Acá va tu historia, con tus palabras]\n\nHoy en SOBRA somos un equipo y ya hicimos más de 50 webs y sistemas.\n\n¿Nos conocemos? Escribinos HOLA.",
+  "alt": [
+   "Hola, soy Valentín",
+   "Estudié marketing y me gusta viajar Soy licenciado en marketing y publicidad. Trabajo con la compu, desde donde esté.",
+   "Así empezó todo Acá va tu historia, con tus palabras. La armo con lo que me contestes.",
+   "Hoy somos un equipo +50 webs y sistemas hechos Diseñadores, programadores, creadores de contenido, fotógrafos y filmmakers.",
+   "Trabajar con nosotros arranca con una charla Primero entendemos tu marca. Después la hacemos realidad. Y te acompañamos en cada paso. ¿Nos conocemos? Escribinos hola"
+  ],
+  "estado": "borrador, falta la historia y las fotos de Valentín"
+ },
+ {
+  "foco": "Manejo de redes",
+  "titulo": "Seis reels nuestros",
+  "publish_at": "2027-01-16T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/seis-1.jpg",
+   "placas/seis-2.jpg",
+   "placas/seis-3.jpg",
+   "placas/seis-4.jpg",
+   "placas/seis-5.jpg"
+  ],
+  "caption": "Seis reels que manejamos. 4,2 millones de vistas. Y uno que no anduvo 🤷\n\nEl que más gente trajo sumó 2.165 seguidores, y 9 de cada 10 vistas fueron en Facebook. El que más enganchó tuvo muchas menos vistas, pero lo miraron 25 segundos en promedio. Y hubo uno que trajo 41.\n\nLos miramos todos, también los que no funcionan. De ahí sale lo que hacemos el mes siguiente.\n\n¿Querés que miremos los tuyos? Escribinos REDES.",
+  "alt": [
+   "Seis reels 4,2 millones de vistas",
+   "El que más gente trajo 2.165 seguidores nuevos Tuvo 3.177.384 vistas. Ojo: 9 de cada 10 fueron en Facebook. Por eso publicamos en los dos lados.",
+   "El que más enganchó 25 segundos promedio mirándolo Tuvo 142.497 vistas, muchas menos que el grande. Pero fue el que la gente miró más tiempo.",
+   "Y el que no anduvo 41 seguidores nuevos 43.656 vistas, por debajo de lo normal de la cuenta. También los miramos: de ahí sale qué cambiar el mes que viene.",
+   "Entre los seis +3.700 seguidores nuevos ¿Querés que miremos los tuyos? Escribinos redes"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "E-commerce",
+  "titulo": "El carrito abandonado",
+  "publish_at": "2027-01-18T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/carrito-1.jpg",
+   "placas/carrito-2.jpg",
+   "placas/carrito-3.jpg",
+   "placas/carrito-4.jpg",
+   "placas/carrito-5.jpg"
+  ],
+  "caption": "Llenaste un carrito, viste el envío y cerraste todo. Sí, vos también 😅\n\n7 de cada 10 carritos quedan sin comprar. Y 4 de cada 10 personas dejaron una compra porque los costos extra eran muy altos.\n\nHacé la prueba: entrá a tu tienda desde el celular y fijate en qué momento aparece el envío.\n\nEscribinos TIENDA y la miramos juntos.\n\nDatos: Baymard Institute, 2026.",
+  "alt": [
+   "Llenaron el carrito y se fueron",
+   "De cada 10 carritos 7 quedan sin comprar Es el promedio de 50 estudios distintos. Fuente: Baymard Institute, 2026",
+   "¿Y por qué se van? 40% dejó una compra porque los costos extra eran muy altos. El envío, los impuestos o algún cargo sorpresa al final. Fuente: Baymard Institute, 2026",
+   "Hacé la prueba hoy Entrá a tu tienda desde el celular. Comprá algo, como si fueras un cliente. ¿Cuándo viste cuánto sale el envío? Si fue en el último paso, ahí hay ventas para recuperar.",
+   "Una tienda clara vende más tranquila La armamos con envíos por Andreani o Correo Argentino y pagos como Mercado Pago, desde USD 850. Escribinos tienda y la miramos juntos"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Sistemas a medida",
+  "titulo": "La planilla te quedó chica",
+  "publish_at": "2027-01-20T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/planilla-1.jpg",
+   "placas/planilla-2.jpg",
+   "placas/planilla-3.jpg",
+   "placas/planilla-4.jpg",
+   "placas/planilla-5.jpg"
+  ],
+  "caption": "Ventas final. Ventas final 2. Ventas final ahora sí 🫠\n\nTres señales de que la planilla ya te quedó chica:\n1. Hay más de una versión.\n2. La entiende una sola persona.\n3. Te enterás tarde de lo que falta.\n\nSi te pasa alguna, charlemos. Armamos el sistema según cómo trabajás.\n\nEscribinos SISTEMA y contanos cuál te pasa.",
+  "alt": [
+   "¿La planilla ya te quedó chica?",
+   "1 Hay dos versiones Ventas final. Ventas final 2. Ventas final ahora sí.",
+   "2 La entiende una persona Y si esa persona se va de vacaciones, el negocio también.",
+   "3 Te enterás tarde Del stock que faltaba. Del cobro que nadie hizo.",
+   "Un sistema se arma según cómo trabajás Nos juntamos, vemos los puntos flojos y elegimos los módulos: cuentas, empleados, compras, ventas o envíos. Escribinos sistema y contanos cuál te pasa"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Manejo de redes",
+  "titulo": "Instagram en Google",
+  "publish_at": "2027-01-22T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/google-1.jpg",
+   "placas/google-2.jpg",
+   "placas/google-3.jpg",
+   "placas/google-4.jpg",
+   "placas/google-5.jpg"
+  ],
+  "caption": "Lo que subís a Instagram también puede salir en Google 👀\n\nPasa desde julio de 2025, con las fotos y los reels públicos de las cuentas profesionales. Las historias y los mensajes privados no salen.\n\nEntonces, en vez de \"nuevo día, nuevas energías\", escribí qué hacés, dónde y para quién.\n\nCompartí y guardá esta datita que sirve, guach.",
+  "alt": [
+   "Tus posts de Instagram también salen en Google",
+   "Pasa desde julio de 2025 Google puede mostrar las fotos y los reels públicos de las cuentas profesionales. Incluso los que subiste desde enero de 2020.",
+   "Lo que no sale Tus historias. Tus mensajes privados. Las cuentas privadas o personales.",
+   "Escribí para que te encuentren Decí qué hacés, dónde y para quién.",
+   "Tu Instagram también es tu vidriera Definimos con vos qué decir y cómo decirlo, para que te encuentren y te reconozcan. Compartí y guardá esta datita que sirve, guach"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "E-commerce y webs",
+  "titulo": "Tu web en el celular",
+  "publish_at": "2027-01-24T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/celular-1.jpg",
+   "placas/celular-2.jpg",
+   "placas/celular-3.jpg",
+   "placas/celular-4.jpg",
+   "placas/celular-5.jpg"
+  ],
+  "caption": "Agarrá el celu y entrá a tu web. Ahora 📱\n\nEl 93,4% de las compras del último Hot Sale se hizo desde el celular. Si ahí cuesta leerla o tarda en cargar, la gente se va.\n\nCada web que hacemos se piensa primero para el celular.\n\nEscribinos WEB y la miramos juntos.\n\nDatos: CACE, Hot Sale 2026, y Deloitte para Google, 2020.",
+  "alt": [
+   "¿Miraste tu web en el celular?",
+   "Tus clientes sí 93,4% de las compras del Hot Sale 2026 se hicieron desde el celular. Fuente: CACE, balance Hot Sale 2026",
+   "Y no les gusta esperar 0,1 segundos más rápido en el celular y un 8,4% más de visitas terminó en compra. Fuente: Deloitte para Google, 37 marcas de Europa y EE. UU., 2020",
+   "Primero, el pulgar Pensamos cada web para el celular.",
+   "Agarrá el celu y probala Si te cuesta leerla, encontrar el botón o esperar que cargue, a tus clientes también. Escribinos web y la miramos juntos"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Sistemas a medida",
+  "titulo": "La reserva de las 3 AM",
+  "publish_at": "2027-01-26T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/reserva-1.jpg",
+   "placas/reserva-2.jpg",
+   "placas/reserva-3.jpg",
+   "placas/reserva-4.jpg",
+   "placas/reserva-5.jpg"
+  ],
+  "caption": "3 de la mañana. Alguien quiere reservar y vos, por suerte, dormís 😴\n\nPara Los Crispines, un alojamiento en Añelo, hicimos la web donde el huésped elige las fechas, ve el precio y reserva. Y también el sistema para ordenar calendario, cobros, gastos y obras.\n\n¿Qué parte de tu negocio depende de que estés despierto?\n\nEscribinos SISTEMA y contanos.",
+  "alt": [
+   "Alguien quiere reservar a las 3 de la mañana",
+   "Entra a la web y reserva solo Mira las fotos, elige las fechas, ve el precio y listo. Los Crispines, alojamiento en Añelo, Neuquén",
+   "A la mañana, todo ordenado Calendario, cobros, gastos y obras en el mismo sistema. También lo hicimos nosotros. Los números son de ejemplo",
+   "¿Cómo se arma? Charlamos cómo trabajás. Buscamos los puntos flojos. Lo diseñamos y lo ves antes de programar. Lo ponemos en línea y lo probamos.",
+   "Que tu negocio no dependa de tu sueño Reservas, stock o cobros: lo armamos a medida. Escribinos sistema y contanos qué hacés"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Manejo de redes",
+  "titulo": "Qué hace el de las redes",
+  "publish_at": "2027-01-28T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/oficio-1.jpg",
+   "placas/oficio-2.jpg",
+   "placas/oficio-3.jpg",
+   "placas/oficio-4.jpg",
+   "placas/oficio-5.jpg"
+  ],
+  "caption": "\"Vos subís fotitos, ¿no?\" No 😂\n\nPrimero se piensa: qué decir, a quién y con qué tono. Después se hace: guiones, posts, historias. Y siempre se mira: qué guardaron, qué compartieron, cuántos escribieron.\n\nTrabajamos mucho con panaderías, heladerías y negocios que elaboran lo que venden.\n\nEscribinos REDES.",
+  "alt": [
+   "¿Qué hace el que te maneja las redes?",
+   "Primero, pensar Qué decir, a quién y con qué tono. Qué se publica cada semana y por qué. Eso es la estrategia. Va antes que la cámara.",
+   "Después, hacer 4 guiones de reels. 2 posts. 8 historias. Cada mes, en el plan Presencia: USD 250. No incluye grabar ni editar los reels. Con los 4 reels editados: USD 500.",
+   "Y siempre, mirar Qué guardan y qué comparten. Qué contenido trajo gente nueva. Cuántos te escribieron. Lo que funcionó se repite. Lo que no, se cambia.",
+   "Vos hacé lo tuyo Nosotros lo contamos Trabajamos mucho con panaderías, heladerías y negocios que elaboran lo que venden. Escribinos redes"
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "E-commerce",
+  "titulo": "Vender desde el interior",
+  "publish_at": "2027-01-30T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/interior-1.jpg",
+   "placas/interior-2.jpg",
+   "placas/interior-3.jpg",
+   "placas/interior-4.jpg",
+   "placas/interior-5.jpg"
+  ],
+  "caption": "¿Vender online es cosa de Buenos Aires? No 🙅\n\nEl 61% de los que compraron online por primera vez en 2026 vive en el interior.\n\nNosotros también somos del interior: Villa Mercedes, San Luis. Y desde acá ya hicimos más de 50 webs y sistemas.\n\nEscribinos TIENDA y arrancamos.\n\nDatos: CACE, Mid Term 2026.",
+  "alt": [
+   "¿Vender online es cosa de Buenos Aires?",
+   "Los que recién empiezan 61% de los que compraron online por primera vez en 2026 vive en el interior. Fuente: CACE, Mid Term 2026",
+   "Ya compra casi todo el país 85% de los argentinos compró online en el último año. Fuente: CACE, Mid Term 2026",
+   "Nosotros también somos del interior +50 webs y sistemas hechos desde Villa Mercedes, San Luis.",
+   "Tu local está en un lugar Tu tienda, en todos Despachás por Andreani o Correo Argentino y manejás todo desde un panel. Escribinos tienda y arrancamos"
+  ],
+  "estado": "propuesta, sin aprobar"
  }
 ]

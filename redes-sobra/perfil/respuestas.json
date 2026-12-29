@@ -1,5 +1,9 @@
 [
  {
+  "cuando": "Escriben HOLA",
+  "texto": "¡Buenas! Soy Valentín, un gusto 🤙\nContame de vos: ¿qué hacés y cómo llegaste a SOBRA?"
+ },
+ {
   "cuando": "Escriben REDES",
   "texto": "¡Buenas! Gracias por escribir 🤙\nContame tu usuario y qué te gustaría lograr: más ventas, más consultas o que te conozcan.\n¿Hoy quién maneja la cuenta?"
  },
