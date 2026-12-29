@@ -1,0 +1,166 @@
+[
+ {
+  "foco": "Redes",
+  "nombre": "La etiqueta de IA",
+  "publish_at": "2027-01-02T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/01.png",
+  "caption": "Si subís una imagen hecha con IA que parece una foto real, Instagram ahora te pide avisarlo.\n\nDesde el 2 de diciembre, lo realista sin etiqueta puede quedar afuera de las recomendaciones, y si se repite, también la cuenta. Ponerla no te baja el alcance. Lo que es claramente ilustración o un retoque menor no la necesita.\n\nSeguir estos cambios es parte de manejar bien las redes de una marca.\n\n¿Querés que veamos cómo está tu cuenta? Escribinos por mensaje.\n\n#InstagramParaNegocios #RedesSociales #MarketingDigital",
+  "alt_text": "Título: ¿La hiciste con IA? Decilo. Dos interruptores comparan: con etiqueta se recomienda igual, sin etiqueta Instagram deja de recomendarla.",
+  "fuentes": [
+   [
+    "Instagram, 2/12/2026 (TechCrunch)",
+    "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+   ]
+  ]
+ },
+ {
+  "foco": "E-commerce",
+  "nombre": "181,5 millones de compras",
+  "publish_at": "2027-01-04T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/02.png",
+  "caption": "181,5 millones de compras online en Argentina, solo en el primer semestre. Un 21% más que el año anterior.\n\nLa gente ya compra así. La pregunta es si cuando busca lo que vendés, encuentra una tienda tuya o la de otro.\n\nHacemos e-commerce que administrás vos: productos, stock, pedidos, pagos y envíos en un mismo lugar.\n\nEscribinos TIENDA por mensaje y te contamos qué incluye.\n\nDato: CACE, estudio Mid Term 2026.\n\n#Ecommerce #TiendaOnline #VentasOnline",
+  "alt_text": "181,5 millones de compras online en Argentina en el primer semestre de 2026, 21% más que un año antes. Fuente: CACE.",
+  "fuentes": [
+   [
+    "CACE Mid Term 2026 (MDZ)",
+    "https://www.mdzol.com/dinero/2026/8/20/el-comercio-electronico-crecio-28-mas-el-primer-semestre-1975163.html"
+   ],
+   [
+    "CACE, estadísticas",
+    "https://cace.org.ar/pages/estadisticas"
+   ]
+  ]
+ },
+ {
+  "foco": "Sistemas",
+  "nombre": "WhatsApp cobra por responder",
+  "publish_at": "2027-01-06T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/03.png",
+  "caption": "¿Tu empresa atiende por WhatsApp con un sistema o un bot conectado? Esto te toca.\n\nDesde el 1 de octubre, Meta cobra los mensajes de atención de la API. Los primeros 1.000 de cada mes, por número, son gratis. Del 1.001 en adelante se pagan, y sin un medio de pago cargado no se entregan.\n\nSi usás la app gratuita de WhatsApp Business, para vos no cambia nada.\n\nUn sistema bien pensado no manda cinco mensajes para resolver lo que entra en uno. Escribinos SISTEMA y vemos cómo está armado el tuyo.\n\n#WhatsAppBusiness #SistemasAMedida #Pymes",
+  "alt_text": "WhatsApp ya cobra por responder. El mensaje 999 y el 1.000 son gratis; el 1.001 se paga. Solo para la API.",
+  "fuentes": [
+   [
+    "Meta, precios oficiales",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages"
+   ],
+   [
+    "Twilio",
+    "https://help.twilio.com/articles/53100462475931"
+   ]
+  ]
+ },
+ {
+  "foco": "Redes",
+  "nombre": "Copia, copia, copia",
+  "publish_at": "2027-01-08T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/04.png",
+  "caption": "Repostear lo de otros te llenaba el feed. Ahora te puede sacar de las recomendaciones.\n\nInstagram ya lo hacía con los reels y este año lo extendió a fotos y carruseles: si la mayor parte de lo que publicás es ajeno, dejás de aparecer en Explorar y en las sugerencias. Agregar un marco o nombrar al autor no alcanza. Tener permiso o una licencia, sí.\n\nLo que funciona es mostrar lo tuyo: tu producto, tu gente, cómo lo hacés. De eso nos ocupamos nosotros.\n\nEscribinos REDES y armamos tu estrategia.\n\n#EstrategiaDeContenido #InstagramParaNegocios #RedesSociales",
+  "alt_text": "La palabra COPIA repetida cuatro veces, cada vez más borrosa. Si tu cuenta vive de repostear, Instagram deja de recomendarla.",
+  "fuentes": [
+   [
+    "Instagram para creadores",
+    "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram"
+   ],
+   [
+    "TechCrunch, 30/4/2026",
+    "https://techcrunch.com/2026/04/30/instagram-restricts-reach-of-content-aggregators-in-new-crackdown/"
+   ]
+  ]
+ },
+ {
+  "foco": "E-commerce",
+  "nombre": "El botón obligatorio",
+  "publish_at": "2027-01-10T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/05.png",
+  "caption": "Entrá a tu tienda y buscá el botón de arrepentimiento. ¿Está?\n\nEn Argentina es obligatorio para quien vende online. Quien compra tiene 10 días corridos para arrepentirse, y el botón tiene que estar a la vista.\n\nEn las tiendas que hacemos, los pedidos y los arrepentimientos se gestionan desde el mismo panel.\n\n¿Tu tienda no lo tiene? Escribinos y lo vemos.\n\n#Ecommerce #TiendaOnline #VenderOnline",
+  "alt_text": "Tu tienda online necesita este botón: botón de arrepentimiento. Es obligatorio en Argentina, con 10 días corridos para devolver.",
+  "fuentes": [
+   [
+    "argentina.gob.ar, Ley simple",
+    "https://www.argentina.gob.ar/justicia/derechofacil/leysimple/boton-arrepentimiento"
+   ]
+  ]
+ },
+ {
+  "foco": "Sistemas",
+  "nombre": "La IA y tu stock",
+  "publish_at": "2027-01-12T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/06.png",
+  "caption": "Meta ya tiene un agente de IA que contesta por vos en WhatsApp Business. Usa lo que encuentra: tu catálogo, tu perfil, tu web y lo que le cargues.\n\nAhí está el punto. Si tu stock y tus precios están repartidos entre un cuaderno, una planilla y la memoria de alguien, la IA no lo resuelve.\n\nPrimero se ordena la información. Después se automatiza. Hacemos sistemas a medida para que todo eso viva en un solo lugar.\n\nEscribinos SISTEMA y charlamos cómo trabajás hoy.\n\n#InteligenciaArtificial #SistemasAMedida #WhatsAppBusiness",
+  "alt_text": "La IA ya atiende tu WhatsApp. ¿Sabe qué te queda en stock? Un chat pregunta por una campera en M y la respuesta es: Dejame ver.",
+  "fuentes": [
+   [
+    "WhatsApp, ayuda oficial",
+    "https://faq.whatsapp.com/291930066973116"
+   ],
+   [
+    "La Nación, llegada a Argentina",
+    "https://www.lanacion.com.ar/tecnologia/whatsapp-business-como-funciona-el-agente-de-ia-que-ahora-te-respondera-siempre-y-que-promete-nid24022026/"
+   ]
+  ]
+ },
+ {
+  "foco": "Redes",
+  "nombre": "15 minutos",
+  "publish_at": "2027-01-14T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/07.png",
+  "caption": "Subiste la historia y viste el error de tipeo. Ya no hace falta borrarla.\n\nInstagram ahora deja editarla durante 15 minutos: texto, música, stickers y dibujos. Conserva las vistas y le aparece la marca de editada. La foto o el video no se pueden cambiar. Si todavía no te aparece la opción, actualizá la app: puede tardar en llegar.\n\nUn error se corrige en 15 minutos. Qué contar cada mes lleva un poco más, y ahí entramos nosotros.\n\nEscribinos REDES y te contamos cómo trabajamos.\n\n#HistoriasDeInstagram #RedesSociales #MarketingDigital",
+  "alt_text": "15 minutos para corregir una historia de Instagram. Se puede cambiar texto, música, stickers y dibujos, no la foto o el video.",
+  "fuentes": [
+   [
+    "Gizmodo",
+    "https://gizmodo.com/instagram-now-lets-you-edit-stories-you-already-posted-2000841943"
+   ]
+  ]
+ },
+ {
+  "foco": "E-commerce",
+  "nombre": "El descuento que no pusiste",
+  "publish_at": "2027-01-16T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/08.png",
+  "caption": "Un cliente te reclama un 20% que vos no anunciaste. Puede haber salido de tu propia web.\n\nMeta puede detectar códigos de descuento en tu tienda y mostrarlos en tus anuncios. Si te aparece, se revisa en Commerce Manager, en Configuración, Offer merchandising, opción Detected offers. No está en todas las cuentas.\n\nTu tienda y tus anuncios tienen que decir lo mismo. Cuando se piensan juntos, eso pasa.\n\nEscribinos TIENDA y revisamos la tuya.\n\n#MetaAds #Ecommerce #PublicidadDigital",
+  "alt_text": "¿Quién puso ese descuento en tu anuncio? Un cupón de 20% encontrado en tu web. Se revisa en Commerce Manager, Detected offers.",
+  "fuentes": [
+   [
+    "Jon Loomer",
+    "https://www.jonloomer.com/meta-ads-promotions-email-sign-up-offers/"
+   ],
+   [
+    "PPC Land",
+    "https://ppc.land/meta-can-add-website-offers-to-copied-ads-even-with-promotions-turned-off/"
+   ]
+  ]
+ },
+ {
+  "foco": "Sistemas",
+  "nombre": "No entra en una planilla",
+  "publish_at": "2027-01-18T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "IMAGE",
+  "imagen": "posts/09.png",
+  "caption": "La planilla servía cuando eran diez clientes.\n\nEste es uno de los sistemas que hicimos: reservas, cobros y gastos en una sola pantalla, desde la compu o el celular. Los números que ves son de ejemplo.\n\nLo armamos según cómo trabaja cada empresa: primero nos juntamos, vemos qué se pierde en el camino y definimos qué conviene ordenar.\n\nEscribinos SISTEMA y contanos qué tenés hoy en el aire.\n\n#SistemasAMedida #GestionDeNegocios #Pymes",
+  "alt_text": "Tu negocio no entra en una planilla. Pantalla de un sistema de gestión hecho por SOBRA, con datos de ejemplo.",
+  "fuentes": [
+   [
+    "Trabajo propio, publicado en la web de SOBRA",
+    null
+   ]
+  ]
+ }
+]
