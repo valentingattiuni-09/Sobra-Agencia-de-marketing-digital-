@@ -11,9 +11,11 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - Lenis 1.1.13 (jsdelivr)
 
 ## Estructura
-- Home (`#pg-home`), recorrido común a las dos ramas: intro con partículas que forman la notebook → se abre → logo → pregunta →
-  quiénes somos con la S de partículas (`#lab`) → elegir experiencia (`#elegir`: Web y sistemas / Redes sociales) → Trabajemos juntos (`#contacto`).
-  El botón "Elegir mi experiencia" de la primera pantalla salta directo a `#elegir`; el botón atrás del navegador también vuelve ahí.
+- Home (`#pg-home`), en este orden (pedido de Valentín: que elijan rápido):
+  1. `#intro`: una sola pantalla que se reproduce sola, como un video (tiempos en `GUION`): partículas → notebook que se abre → logo → pregunta. Sin scroll.
+  2. `#elegir`: Web y sistemas / Redes sociales. El botón atrás del navegador vuelve acá.
+  3. `#lab`: quiénes somos y cómo trabajamos, con la S de partículas y scroll. Los mensajes son los `.msg` (rótulo en `data-l`, texto en `data-p`).
+  4. `#contacto`.
 - Cada rama es una home propia y las dos arrancan igual: hero → "Nosotros" (`#web-nosotros`, `#redes-nosotros`) → ejemplos. El edificio 3D (`#ejemplo`) está en `#pg-web`.
 - La clase `.sub` es solo de la barra de secciones: no reutilizarla en textos.
 - Páginas por hash: `#desarrollo-web` (`#pg-web`: `#trabajos` = notebook 3D que se abre al llegar; el trabajo se elige con botones, y precios web), `#redes-sociales`
