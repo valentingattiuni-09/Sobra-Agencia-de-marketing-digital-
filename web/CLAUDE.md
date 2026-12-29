@@ -11,9 +11,11 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - Lenis 1.1.13 (jsdelivr)
 
 ## Estructura
-- Home (`#pg-home`): intro con partículas que forman la notebook → se abre → pantalla con logo
-  SOBRA Studio → pregunta "¿Querés una página web como esta?" → carrusel de servicios (`#web`)
-  → laboratorio con S de partículas (`#lab`) → ejemplo edificio (`#ejemplo`) → portadas de trabajos (`#trabajos-home`) → Trabajemos juntos (`#contacto`).
+- Home (`#pg-home`), recorrido común a las dos ramas: intro con partículas que forman la notebook → se abre → logo → pregunta →
+  quiénes somos con la S de partículas (`#lab`) → elegir experiencia (`#elegir`: Web y sistemas / Redes sociales) → Trabajemos juntos (`#contacto`).
+  El botón "Elegir mi experiencia" de la primera pantalla salta directo a `#elegir`; el botón atrás del navegador también vuelve ahí.
+- Cada rama es una home propia y las dos arrancan igual: hero → "Nosotros" (`#web-nosotros`, `#redes-nosotros`) → ejemplos. El edificio 3D (`#ejemplo`) está en `#pg-web`.
+- La clase `.sub` es solo de la barra de secciones: no reutilizarla en textos.
 - Páginas por hash: `#desarrollo-web` (`#pg-web`: `#trabajos` = notebook 3D que se abre al llegar; el trabajo se elige con botones, y precios web), `#redes-sociales`
   (`#pg-redes`: cómo trabajamos, estadísticas y planes) y `#quienes-somos` (`#pg-quienes`).
   El link viejo `#servicios` lleva a `#desarrollo-web`.
@@ -25,7 +27,7 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - Web corporativa: desde USD 450
 - E-commerce: desde USD 850
 - Sistema a medida: desde USD 2.400
-- Qué incluye cada servicio web: texto aprobado por Valentín, completo en `#web-precios` (`.serv`) y resumido en las tarjetas de la home (`#svTrack`). Si cambia uno, cambiar los dos.
+- Qué incluye cada servicio web: texto aprobado por Valentín, en `#web-precios` (`.serv`).
 - Redes sociales: Presencia USD 250/mes · Crecimiento USD 500/mes · Marca completa USD 650 (4 reels) / USD 850 (8 reels, "Mejor valor")
 
 ## Marca (manual SOBRA v05)
