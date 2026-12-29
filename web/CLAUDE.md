@@ -23,8 +23,9 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 ## Servicios y precios (no inventar otros)
 - Landing page: desde USD 250
 - Web corporativa: desde USD 450
-- E-commerce: desde USD 850 (no detallar medios de pago)
-- Sistema a medida: desde USD 2.400 (constructoras de 100 a 1000 empleados)
+- E-commerce: desde USD 850
+- Sistema a medida: desde USD 2.400
+- Qué incluye cada servicio web: texto aprobado por Valentín, completo en `#web-precios` (`.serv`) y resumido en las tarjetas de la home (`#svTrack`). Si cambia uno, cambiar los dos.
 - Redes sociales: Presencia USD 250/mes · Crecimiento USD 500/mes · Marca completa USD 650 (4 reels) / USD 850 (8 reels, "Mejor valor")
 
 ## Marca (manual SOBRA v05)

@@ -358,6 +358,23 @@ body.on-page #pg-home{display:none}
 .precio span{font-size:14px;opacity:.72}
 .precio small{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.72}
 .rs-sub{color:var(--gris);max-width:56ch;margin:-3vh 0 6vh}
+.serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.serv .pcard{min-width:0}.serv p{margin:0}
+.serv .tipo{font-size:clamp(26px,3vw,42px)}
+.serv .ancha{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:32px clamp(32px,5vw,80px);align-items:start}
+.serv .cab{display:flex;flex-direction:column;gap:18px}
+.serv .det{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px}
+.serv .todo{grid-column:1/-1}
+.serv ul{align-content:start}
+.serv .dest.ancha ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}
+.serv .dest.ancha li{display:block;padding-top:16px;border-top:1px solid rgba(255,255,255,.4);font-size:clamp(17px,1.5vw,21px);line-height:1.4;color:var(--blanco)}
+.serv .dest.ancha li::before{display:none}
+.serv .det h3{margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--linea);font-size:19px}
+.serv dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px;margin:0}
+.serv dt{font-weight:800;font-size:16px}.serv dd{margin:3px 0 0;color:rgba(255,255,255,.72);font-size:15px;line-height:1.45}
+@media (max-width:1100px){.serv dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.serv,.serv .ancha{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.serv .det,.serv dl,.serv .dest.ancha ul{grid-template-columns:minmax(0,1fr)}.serv dl{gap:14px}}
 .pcard .rs-nota{font-size:13px;opacity:.8}
 .rs-opts{display:grid;grid-template-columns:1fr 1fr;border:1px solid rgba(17,18,20,.25)}
 .rs-opts button{appearance:none;border:0;border-radius:0;background:transparent;color:var(--negro);font:700 15px var(--f-texto);min-height:52px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
@@ -423,8 +440,8 @@ body.on-page #pg-home{display:none}
         <div class="top"><div class="label" style="color:rgba(255,255,255,.75)">Una página, un objetivo</div></div>
         <div class="tipo">Landing page</div>
         <div class="precio"><small>Desde</small><b>USD 250</b></div>
-        <p>Para lanzamientos, preventas y campañas. Todo lleva a una sola acción: reservar, comprar o escribirte.</p>
-        <ul><li>Diseño con movimiento y 3D</li><li>Lista para tus anuncios</li><li>WhatsApp o formulario integrado</li></ul>
+        <p>Una sola página pensada para un objetivo: que te escriban, compren o dejen sus datos.</p>
+        <ul><li>Diseño propio, adaptado a celulares y computadoras</li><li>Conexión con WhatsApp</li></ul>
         <a class="btn btn-blanco-azul" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20Landing%20page." target="_blank" rel="noopener" data-hot>Pedir información</a>
       </article>
       <article class="card c-blanco">
@@ -432,8 +449,8 @@ body.on-page #pg-home{display:none}
         <div class="top"><div class="label">Tu empresa, completa</div></div>
         <div class="tipo">Web corporativa</div>
         <div class="precio"><small>Desde</small><b>USD 450</b></div>
-        <p>Quién sos, cómo trabajás y a qué te dedicás. Para vender por contacto: el cliente te escribe y vos cerrás la venta.</p>
-        <ul><li>Quiénes somos, servicios y proceso</li><li>Formulario de contacto para pedir presupuesto</li><li>Botón de WhatsApp en cada sección</li></ul>
+        <p>La presentación completa de tu empresa.</p>
+        <ul><li>Hasta 6 secciones</li><li>Diseño propio, adaptado a celulares y computadoras</li><li>Conexión con WhatsApp y con email</li></ul>
         <a class="btn btn-azul" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20Web%20corporativa." target="_blank" rel="noopener" data-hot>Pedir información</a>
       </article>
       <article class="card c-negro">
@@ -441,17 +458,17 @@ body.on-page #pg-home{display:none}
         <div class="top"><div class="label">Vendé online</div></div>
         <div class="tipo">E-commerce</div>
         <div class="precio"><small>Desde</small><b>USD 850</b></div>
-        <p>Tu tienda online para vender productos las 24 horas, con la identidad de tu marca.</p>
-        <ul><li>Catálogo, stock y envíos</li><li>Panel de administración</li></ul>
+        <p>Una tienda online que administrás vos.</p>
+        <ul><li>Pagos y envíos integrados</li><li>Pedidos, stock y facturación</li><li>Clientes, usuarios y permisos</li></ul>
         <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20E-commerce." target="_blank" rel="noopener" data-hot>Pedir información</a>
       </article>
       <article class="card c-azul">
         <div class="shine"></div>
-        <div class="top"><div class="label" style="color:rgba(255,255,255,.75)">Para constructoras</div></div>
+        <div class="top"><div class="label" style="color:rgba(255,255,255,.75)">Hecho para tu empresa</div></div>
         <div class="tipo">Sistema a medida</div>
         <div class="precio"><small>Desde</small><b>USD 2.400</b></div>
-        <p>Un sistema web para empresas constructoras de 100 a 1000 empleados.</p>
-        <ul><li>Compras y ventas de materiales</li><li>Costos de obras y cálculos</li><li>Certificaciones y empleados</li></ul>
+        <p>Un sistema armado según cómo trabaja tu empresa.</p>
+        <ul><li>Reuniones para definir qué sistematizar</li><li>Módulos según la necesidad: cuentas, empleados, compras, ventas, envíos y más</li></ul>
         <a class="btn btn-blanco-azul" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20Sistema%20a%20medida." target="_blank" rel="noopener" data-hot>Pedir información</a>
       </article>
     </div>
@@ -647,23 +664,31 @@ body.on-page #pg-home{display:none}
   <section class="block wrap" id="web-precios"><div class="inner">
     <div class="label">Qué hacemos</div>
     <h2>Elegí la web que necesitás.</h2>
-    <div class="grid3 grid4">
+    <div class="serv">
       <article class="pcard dest"><div class="label" style="color:rgba(255,255,255,.75)">Una página, un objetivo</div><div class="tipo">Landing page</div>
         <div class="precio"><small>Desde</small><b>USD 250</b></div>
-        <ul><li>Diseño con movimiento y 3D</li><li>Lista para tus anuncios</li><li>WhatsApp o formulario integrado</li></ul>
+        <p>Una sola página pensada para un objetivo: que te escriban, compren o dejen sus datos.</p>
+        <ul><li>Diseño propio, adaptado a celulares y computadoras</li><li>Conexión con WhatsApp</li></ul>
         <a class="btn btn-blanco-azul" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20Landing%20page." target="_blank" rel="noopener" data-hot>Pedir información</a></article>
       <article class="pcard claro"><div class="label">Tu empresa, completa</div><div class="tipo">Web corporativa</div>
         <div class="precio"><small>Desde</small><b>USD 450</b></div>
-        <ul><li>Quién sos, cómo trabajás y a qué te dedicás</li><li>Formulario de contacto para pedir presupuesto</li><li>Ideal si vendés por contacto, no por la web</li></ul>
+        <p>La presentación completa de tu empresa.</p>
+        <ul><li>Hasta 6 secciones, por ejemplo: Quiénes somos, Qué hacemos, Servicios y Contacto</li><li>Diseño propio, adaptado a celulares y computadoras</li><li>Conexión con WhatsApp y con email</li></ul>
         <a class="btn btn-azul" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20Web%20corporativa." target="_blank" rel="noopener" data-hot>Pedir información</a></article>
-      <article class="pcard"><div class="label">Vendé online</div><div class="tipo">E-commerce</div>
+      <article class="pcard ancha"><div class="cab"><div class="label">Vendé online</div><div class="tipo">E-commerce</div>
         <div class="precio"><small>Desde</small><b>USD 850</b></div>
-        <ul><li>Catálogo, stock y envíos</li><li>Panel de administración</li></ul>
-        <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20E-commerce." target="_blank" rel="noopener" data-hot>Pedir información</a></article>
-      <article class="pcard dest"><div class="label" style="color:rgba(255,255,255,.75)">Para constructoras</div><div class="tipo">Sistema a medida</div>
+        <p>Una tienda online que administrás vos.</p>
+        <a class="btn btn-blanco" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20E-commerce." target="_blank" rel="noopener" data-hot>Pedir información</a></div>
+        <div class="det">
+          <section><h3>Tienda</h3><ul><li>Diseño y desarrollo completo, adaptado a celulares y computadoras</li><li>Secciones a elección, dentro de lo acordado</li></ul></section>
+          <section><h3>Integraciones</h3><ul><li>Pagos: por ejemplo, Mercado Pago, Getnet o Payway</li><li>Envíos: por ejemplo, Andreani o Correo Argentino</li></ul></section>
+          <section class="todo"><h3>Back office</h3><dl><div><dt>Dashboard</dt><dd>Ingresos, ventas y alertas de stock bajo</dd></div><div><dt>Pedidos</dt><dd>Estados, búsqueda, filtros y arrepentimientos</dd></div><div><dt>Despachos</dt><dd>Preparación, envío, demoras y seguimiento</dd></div><div><dt>Stock</dt><dd>Talles, colores, mínimos, ingresos y movimientos</dd></div><div><dt>Productos</dt><dd>Fotos, precios, marcas y categorías</dd></div><div><dt>Facturación</dt><dd>Facturas electrónicas y notas de crédito</dd></div><div><dt>Clientes</dt><dd>Historial y total de compras</dd></div><div><dt>Usuarios y roles</dt><dd>Accesos y permisos del equipo</dd></div><div><dt>Configuración</dt><dd>Banners, videos y barra superior</dd></div></dl></section>
+        </div></article>
+      <article class="pcard dest ancha"><div class="cab"><div class="label" style="color:rgba(255,255,255,.75)">Hecho para tu empresa</div><div class="tipo">Sistema a medida</div>
         <div class="precio"><small>Desde</small><b>USD 2.400</b></div>
-        <ul><li>Para empresas de 100 a 1000 empleados</li><li>Compras y ventas de materiales</li><li>Costos de obras y cálculos</li><li>Certificaciones y empleados</li></ul>
-        <a class="btn btn-blanco-azul" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20Sistema%20a%20medida." target="_blank" rel="noopener" data-hot>Pedir información</a></article>
+        <p>Un sistema armado según cómo trabaja tu empresa.</p>
+        <a class="btn btn-blanco-azul" href="https://wa.me/5490000000000?text=Hola%20SOBRA%2C%20quiero%20info%20sobre%20Sistema%20a%20medida." target="_blank" rel="noopener" data-hot>Pedir información</a></div>
+        <div class="det"><section class="todo"><ul><li>Reuniones para detectar puntos flojos y definir qué sistematizar</li><li>Módulos según la necesidad: cuentas, empleados, compras, ventas, envíos y más</li></ul></section></div></article>
     </div>
   </div></section>
 
