@@ -74,6 +74,8 @@ body:not([data-view="home"]) .wa-float{opacity:1;transform:none;pointer-events:a
 #intro{position:relative;height:100vh;height:100svh;background:#000}
 .stage{position:relative;height:100vh;height:100svh;overflow:hidden;background:#000}
 #gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#introV{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+body.viva .head{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(17,18,20,.86)}
 .loader{position:absolute;right:max(24px, calc((100vw - 1280px)/2));bottom:calc(9vh + env(safe-area-inset-bottom,0px));z-index:3;display:grid;justify-items:end;gap:10px;pointer-events:none;transition:opacity .8s}
 .loader .pct{font-family:var(--f-titulo);font-size:clamp(32px,4.8vw,58px);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .loader .lb{width:min(200px,40vw);height:2px;background:var(--linea)}
@@ -405,6 +407,7 @@ body.on-page #pg-home{display:none}
 <section id="intro" aria-label="Intro">
   <div class="stage">
     <canvas id="gl" aria-hidden="true"></canvas>
+    <video id="introV" muted playsinline preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
     <div class="loader" id="loader"><div class="label">Cargando experiencia</div><div class="pct" id="pct">000</div><div class="lb"><i id="lbar"></i></div></div>
     <div class="icopy c0" id="c0" style="opacity:1"><div class="label" style="margin-bottom:16px">Estudio digital</div><h1>Tu marca.<br>En otra dimensión.</h1><p style="margin-top:20px;color:var(--gris);font-size:17px;max-width:36ch">Hacemos webs, sistemas a medida y redes sociales con estrategia.</p><a class="btn btn-blanco" href="#elegir" data-hot>Elegir mi experiencia</a></div>
 
@@ -773,6 +776,10 @@ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 const ss=(a,b,v)=>{const t=clamp((v-a)/(b-a));return t*t*(3-2*t);};
 const hasGL=(()=>{try{const c=document.createElement('canvas');return !!(window.THREE&&THREE.GLTFLoader&&window.MeshoptDecoder&&(c.getContext('webgl')||c.getContext('experimental-webgl')));}catch(e){return false;}})();
 const loadImg=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src;});
+// lo pesado que no se ve en la intro espera a que termine (o a que la persona baje o cambie de página)
+const cola=[]; let suelto=false; const tarde=f=>suelto?f():cola.push(f);
+function soltar(){ if(suelto) return; suelto=true; cola.splice(0).forEach((f,i)=>setTimeout(f,i*150)); }
+addEventListener('scroll',()=>{ if(scrollY>10) soltar(); },{passive:true});
 const IMG_LOGO=$('#pLogo').src, IMG_AER=$('#pAer').src;
 
 /* scroll suave */
@@ -784,7 +791,7 @@ if(!reduce&&window.Lenis&&window.gsap){ try{
 }catch(e){lenis=null;} }
 /* páginas: home / quiénes somos / servicios (por #hash) */
 const VIEWS={'quienes-somos':'pg-quienes','desarrollo-web':'pg-web','redes-sociales':'pg-redes'};
-function setView(v){ document.body.dataset.view=v; document.body.classList.toggle('on-page',v!=='home');
+function setView(v){ if(v!=='home') soltar(); document.body.dataset.view=v; document.body.classList.toggle('on-page',v!=='home');
   document.querySelectorAll('.page').forEach(pg=>pg.hidden=pg.id!==VIEWS[v]);
   document.querySelectorAll('.head nav a').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+v));
   if(window.ScrollTrigger) requestAnimationFrame(()=>ScrollTrigger.refresh()); }
@@ -817,10 +824,13 @@ addEventListener('scroll',chrome,{passive:true});
 /* ================= INTRO ================= */
 const elegir=$('#elegir'),intro=$('#intro'),portal=$('#portal'),c0=$('#c0'),loader=$('#loader');
 const pAer=$('#pAer'),pEye=$('#pEye'),pLogo=$('#pLogo'),pTag=$('#pTag'),pQ=$('#pQ'),qB=$('#qB'),qC=$('#qC');
-/* la intro se reproduce sola, como un video: [segundo, avance]. Si la persona baja antes de que termine, salta al final */
-const GUION=[[0,0],[.8,.02],[3,.36],[4.5,.63],[5.3,.665],[7,.96],[7.3,1]];
-function introP(t){ if(reduce||intro.getBoundingClientRect().bottom<innerHeight*.15) return 1;
-  for(let i=1;i<GUION.length;i++){ const [a,pa]=GUION[i-1],[b,pb]=GUION[i]; if(t<b) return pa+(pb-pa)*clamp((t-a)/(b-a)); } return 1; }
+/* guion de la intro: [segundo, avance]. La curva es continua, sin tirones entre tramos. Si la persona baja antes, salta al final */
+const GUION=[[0,0],[2,0],[4.2,.07],[6.6,.36],[7.1,.4],[8.9,.63],[9.9,.67],[12.2,.92],[13,1]];
+const curva=(()=>{ const n=GUION.length, h=[], d=[], m=[0]; for(let i=0;i<n-1;i++){ h[i]=GUION[i+1][0]-GUION[i][0]; d[i]=(GUION[i+1][1]-GUION[i][1])/h[i]; }
+  for(let i=1;i<n-1;i++) m[i]=d[i-1]*d[i]<=0?0:2*d[i-1]*d[i]/(d[i-1]+d[i]); m[n-1]=0;
+  return t=>{ if(t<=0) return 0; if(t>=GUION[n-1][0]) return 1; let i=0; while(t>=GUION[i+1][0]) i++; const u=(t-GUION[i][0])/h[i], a=u*u, b=a*u;
+    return (2*b-3*a+1)*GUION[i][1]+(b-2*a+u)*h[i]*m[i]+(3*a-2*b)*GUION[i+1][1]+(b-a)*h[i]*m[i+1]; }; })();
+const introP=t=>reduce||intro.getBoundingClientRect().bottom<innerHeight*.15?1:curva(t);
 
 // pregunta palabra por palabra
 function splitWords(el){const out=[];[...el.childNodes].forEach(node=>{
@@ -845,12 +855,35 @@ function portalPhase(p){
 }
 
 // sin 3D: arranca en el logo y pasa a la pregunta
-function soloTexto(){ const t0=performance.now(), f=()=>{portalPhase(introP(4.5+(performance.now()-t0)/1000));requestAnimationFrame(f);}; f(); }
-if(!hasGL||reduce&&false){ /* sin WebGL: hero directo */ }
-if(!hasGL){
-  portal.style.opacity=1; portal.classList.add('on'); $('#gl').style.display='none'; loader.style.display='none'; c0.style.display='none';
-  soloTexto();
-} else laptopScene();
+function soloTexto(){ const t0=performance.now(), f=()=>{portalPhase(introP(8.9+(performance.now()-t0)/1000));requestAnimationFrame(f);}; f(); }
+// intro en vivo: respaldo si el video no se puede reproducir
+function introViva(){ if(hasGL){ laptopScene(); return; }
+  portal.style.opacity=1; portal.classList.add('on'); $('#gl').style.display='none'; loader.style.display='none'; c0.style.display='none'; soloTexto(); }
+// une la compu (video o canvas) con los textos y la pantalla que viene después
+function compIntro(p,portrait,el){
+  const po=portrait?ss(.57,.63,p):ss(.56,.63,p);
+  el.style.opacity=portrait?1-ss(.5,.57,p):1; el.style.visibility=po>=.999?'hidden':'visible';
+  c0.style.opacity=1-ss(.07,.11,p); c0.style.visibility=p<.11?'visible':'hidden';
+  portal.style.opacity=po; portal.classList.toggle('on',po>.95); portalPhase(p);
+  document.body.classList.toggle('viva',p<1); if(p>=1) soltar();
+  return po;
+}
+/* La intro es un video grabado de la escena 3D (intro/compu.mp4 e intro/celular.mp4): fluido en cualquier equipo.
+   Los textos van por encima y siguen el tiempo del video. */
+function introVideo(){
+  const v=$('#introV'), cv=$('#gl'), vert=innerWidth/innerHeight<.8; let T=0,last=0,anda=false,cayo=false;
+  const cae=()=>{ if(anda||cayo) return; cayo=true; clearTimeout(plazo); v.remove(); cv.style.display=''; loader.style.display=''; introViva(); };
+  const plazo=setTimeout(cae,7000); cv.style.display='none'; loader.style.display='none';
+  v.addEventListener('playing',()=>{ anda=true; clearTimeout(plazo); },{once:true}); v.addEventListener('error',cae);
+  v.src=vert?'intro/celular.mp4':'intro/compu.mp4'; const pr=v.play(); if(pr) pr.catch(cae);
+  requestAnimationFrame(function f(now){ if(cayo) return; requestAnimationFrame(f); if(document.body.dataset.view!=='home'){ last=0; return; }
+    if(anda){ T+=last?Math.min((now-last)/1000,.25):0;
+      if(!v.ended&&!v.paused){ const e=v.currentTime-T; T=Math.abs(e)>.12?v.currentTime:T+e*.05; } }
+    last=now; const p=introP(T); if(compIntro(p,vert,v)>=.999&&!v.paused&&T>8.95) v.pause(); });
+}
+if(reduce) introViva();
+else if(document.hidden) document.addEventListener('visibilitychange',function f(){ if(!document.hidden){ document.removeEventListener('visibilitychange',f); introVideo(); } });
+else introVideo();
 
 function studioEnv(renderer,tint=0x283b96){
   const env=new THREE.Scene();
@@ -995,15 +1028,14 @@ function laptopScene(){
     const K0={pos:V(0,2.6,7.2),tgt:V(0,.2,0)},K1={pos:V(0,1.9,6.0),tgt:V(0,1.0,-.4)};
     const cPos=V(),cTgt=V(),tA=V(),tB=V();
     let mouseX=0,mouseY=0; addEventListener('pointermove',e=>{mouseX=e.clientX/innerWidth-.5;mouseY=e.clientY/innerHeight-.5;});
-    const DRIFT=reduce?0:.25, LOAD=reduce?.01:1.9, HOLD=reduce?0:.3; let loaded=false,solidT=0,sp3=0,vt=0,measured=false,doneAt=0,time=0,last=0;
+    const DRIFT=reduce?0:.25, LOAD=reduce?.01:1.9, HOLD=reduce?0:.3; let loaded=false,solidT=0,measured=false,doneAt=0,time=0,last=0;
 
     function frame(now){
       if(document.body.dataset.view!=='home'){requestAnimationFrame(frame);return;}
-      const real=last?(now-last)/1000:0, dt=Math.min(real,loaded?1/30:.1); last=now; if(loaded) vt+=Math.min(real,.25); time+=dt; const lt=clamp((time-DRIFT)/(LOAD-DRIFT));
+      const real=last?(now-last)/1000:0, dt=Math.min(real,.1); last=now; time+=dt; const lt=clamp((time-DRIFT)/(LOAD-DRIFT));
       if(!loaded){setLoad(.35+.65*clamp(time/LOAD));if(lt>=1){loaded=true;doneAt=time;loader.classList.add('done');}}
-      const target=introP(vt); sp3+=(target-sp3)*(reduce?1:.12); const p=loaded?sp3:0;
-      const portrait=aspect<1; const po=portrait?ss(.57,.63,p):ss(.56,.63,p);
-      canvas.style.opacity=portrait?1-ss(.5,.57,p):1;
+      const p=introP(time);
+      const po=compIntro(p,aspect<1,canvas);
       if(po<.999){
         pmat.uniforms.uT.value=lt; pmat.uniforms.uTime.value=time;
         solidT=loaded?ss(.015,.09,p):0;
@@ -1028,12 +1060,8 @@ function laptopScene(){
         const idle=reduce?0:(1-dive);
         cPos.x+=(Math.sin(time*.4)*.07+mouseX*.35)*idle; cPos.y+=(Math.cos(time*.33)*.04-mouseY*.2)*idle;
         camera.position.copy(cPos); camera.lookAt(cTgt); stars.rotation.y=time*.008+p*.3;
-        c0.style.opacity=1-ss(.03,.07,p); c0.style.visibility=p<.07?'visible':'hidden';
         renderer.render(scene,camera);
       }
-      portal.style.opacity=po; portal.classList.toggle('on',po>.95);
-      canvas.style.visibility=po>=.999?'hidden':'visible';
-      portalPhase(p);
       requestAnimationFrame(frame);
     }
     requestAnimationFrame(frame);
@@ -1044,7 +1072,7 @@ function laptopScene(){
 const ex=$('#ejemplo'),exSteps=[...document.querySelectorAll('#exSteps li')],dss=[...document.querySelectorAll('.ds')];
 function exP(){const r=ex.getBoundingClientRect();return clamp(-r.top/(ex.offsetHeight-innerHeight));}
 let exStage=-1; function setStage(i){if(i===exStage)return;exStage=i;exSteps.forEach((li,j)=>li.classList.toggle('on',j===i));dss.forEach((d,j)=>d.classList.toggle('on',j===i));}
-if(hasGL) towerScene(); else addEventListener('scroll',()=>setStage(Math.min(3,Math.floor(exP()*4))),{passive:true});
+if(hasGL) tarde(towerScene); else addEventListener('scroll',()=>setStage(Math.min(3,Math.floor(exP()*4))),{passive:true});
 function towerScene(){
   const canvas=$('#tower'); const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
   renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.5:2)); renderer.outputEncoding=THREE.sRGBEncoding; renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.1;
@@ -1103,7 +1131,7 @@ function setMsgs(q){ const N=msgs.length, seg=q*N, k=Math.min(N-1,Math.floor(seg
   msgs.forEach((m,i)=>{ const local=seg-i; const inn=ss(0,.35,local), out=i<N-1?ss(.75,1,local):0; const sp=[...m.querySelectorAll('span')], n=sp.length;
   sp.forEach((s,j)=>{ const d=j/n*.5; const vi=clamp((inn*1.5-d)/.5), vo=clamp((out*1.5-d)/.5); const v=vi*(1-vo);
     s.style.opacity=v>0?1:0; s.style.transform=`translateY(${(1-vi)*105-vo*105}%)`; }); }); }
-if(hasGL) loadImg(IMG_AER).then(img=>{ if(!img) return; labScene(img,{canvas:'#labgl',section:'#lab',getQ:labP,onQ:setMsgs,side:2.6}); labScene(img,{canvas:'#ctagl',section:'#contacto',getQ:()=>.5,side:3.4,fixed:true}); }); else addEventListener('scroll',()=>setMsgs(labP()),{passive:true});
+if(hasGL) loadImg(IMG_AER).then(img=>{ if(!img) return; tarde(()=>labScene(img,{canvas:'#labgl',section:'#lab',getQ:labP,onQ:setMsgs,side:2.6})); tarde(()=>labScene(img,{canvas:'#ctagl',section:'#contacto',getQ:()=>.5,side:3.4,fixed:true})); }); else addEventListener('scroll',()=>setMsgs(labP()),{passive:true});
 function labScene(img,o){
   const canvas=$(o.canvas), sec=$(o.section); const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
   renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.5:2)); renderer.setClearColor(0x000000,1);

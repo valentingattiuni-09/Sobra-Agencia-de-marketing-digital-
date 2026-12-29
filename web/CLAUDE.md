@@ -12,7 +12,8 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 
 ## Estructura
 - Home (`#pg-home`), en este orden (pedido de Valentín: que elijan rápido):
-  1. `#intro`: una sola pantalla que se reproduce sola, como un video (tiempos en `GUION`): partículas → notebook que se abre → logo → pregunta. Sin scroll.
+  1. `#intro`: una sola pantalla que se reproduce sola, sin scroll: partículas → notebook que se abre → logo → pregunta. Es un video grabado a 60 fps de la escena 3D (`intro/compu.mp4` horizontal, `intro/celular.mp4` vertical); los textos van en HTML por encima y siguen los tiempos de `GUION`. Si el video no puede reproducirse, corre la escena 3D en vivo (`laptopScene`). Si se cambian los tiempos de `GUION` antes del segundo 9, hay que volver a grabar los videos.
+     Los otros 3D de la home cargan recién al terminar la intro (`tarde` / `soltar`), para que no la traben.
   2. `#elegir`: Web y sistemas / Redes sociales. El botón atrás del navegador vuelve acá.
   3. `#lab`: quiénes somos y cómo trabajamos, con la S de partículas y scroll. Los mensajes son los `.msg` (rótulo en `data-l`, texto en `data-p`).
   4. `#contacto`.
