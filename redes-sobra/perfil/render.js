@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:5400,height:4050}});await p.goto('file://'+__dirname+'/perfil.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);
+const s=await p.$$('.p');for(let i=0;i<s.length;i++)await s[i].screenshot({path:`${__dirname}/placas/${['redes','tienda','sistemas'][i/5|0]}-${i%5+1}.jpg`,type:'jpeg',quality:90});await b.close()})()

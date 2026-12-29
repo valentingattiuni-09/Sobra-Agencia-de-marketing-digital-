@@ -1,0 +1,68 @@
+[
+ {
+  "foco": "Manejo de redes",
+  "publish_at": "2027-01-02T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/redes-1.jpg",
+   "placas/redes-2.jpg",
+   "placas/redes-3.jpg",
+   "placas/redes-4.jpg",
+   "placas/redes-5.jpg"
+  ],
+  "caption": "Datita que sirve, guach 🤙\n\nDos reels que manejamos. Uno llegó a 723 mil vistas y trajo 193 seguidores. El otro hizo 56 mil y trajo 822.\n\nEl grande tuvo el 96% de sus vistas en Facebook. Al chico lo miraron más tiempo, lo guardaron y se lo mandaron a un amigo.\n\nAntes de mirar cuántos lo vieron, mirá qué hicieron después. De eso se trata la estrategia, y es lo que hacemos en SOBRA.\n\n¿Querés que veamos tus números? Escribinos REDES.",
+  "alt": [
+   "Más vistas no siempre son más seguidores. Surfista caminando con la tabla en la cabeza.",
+   "Este reel la rompió: 723.382 vistas y 193 seguidores nuevos, con la captura de estadísticas.",
+   "Este parecía chiquito: 56.163 vistas y 822 seguidores nuevos, con la captura de estadísticas.",
+   "Qué tuvo de distinto: 23 segundos contra 14, 296 compartidos contra 58, 355 guardados contra 111.",
+   "Las vistas son lindas, la estrategia es otra cosa. Dos surfistas entrando al mar."
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "E-commerce",
+  "publish_at": "2027-01-04T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/tienda-1.jpg",
+   "placas/tienda-2.jpg",
+   "placas/tienda-3.jpg",
+   "placas/tienda-4.jpg",
+   "placas/tienda-5.jpg"
+  ],
+  "caption": "Vos en el agua, la tienda vendiendo 🌊\n\nEn seis meses se hicieron 181,5 millones de compras online en Argentina, un 21% más que el año anterior. La gente ya compra así.\n\nHacemos tiendas que manejás vos: stock, pedidos, envíos y pagos en un mismo panel. Y con el botón de arrepentimiento, que es obligatorio.\n\nEscribinos TIENDA y te contamos qué incluye.\n\nDato: CACE, Mid Term 2026.",
+  "alt": [
+   "Tu tienda vende mientras vos estás en el agua. Surfista esperando la ola.",
+   "181,5 millones de compras online en Argentina en seis meses, 21% más que el año anterior.",
+   "¿Tu tienda tiene este botón? Botón de arrepentimiento, obligatorio en Argentina.",
+   "Una tienda que manejás vos. Capturas de una web de reservas hecha por SOBRA.",
+   "Vos andá al agua. E-commerce desde USD 850. Surfista con tabla sobre las rocas."
+  ],
+  "estado": "propuesta, sin aprobar"
+ },
+ {
+  "foco": "Sistemas a medida",
+  "publish_at": "2027-01-06T20:00:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "content_type": "CAROUSEL",
+  "imagenes": [
+   "placas/sistemas-1.jpg",
+   "placas/sistemas-2.jpg",
+   "placas/sistemas-3.jpg",
+   "placas/sistemas-4.jpg",
+   "placas/sistemas-5.jpg"
+  ],
+  "caption": "Nadie surfea cómodo con una tabla prestada.\n\nCon tu negocio pasa lo mismo: el stock en un cuaderno, las ventas en un Excel, los pedidos en WhatsApp y el resto en tu cabeza.\n\nY ojo con esto: desde octubre, si atendés por WhatsApp con un bot o un sistema, Meta cobra las respuestas a partir de la 1.001 de cada mes. En la app gratuita no cambia nada.\n\nHacemos sistemas a medida: primero charlamos, vemos qué se te escapa y después lo armamos.\n\nEscribinos SISTEMA y contanos cómo trabajás.",
+  "alt": [
+   "Una buena tabla se hace a medida, tu sistema también. Artesano dando forma a una tabla.",
+   "¿Dónde está tu negocio hoy? Stock en un cuaderno, ventas en un Excel, pedidos en WhatsApp, el resto en tu cabeza.",
+   "WhatsApp cambió otra vez: desde el mensaje 1.001 de cada mes Meta cobra por responder, solo en la API.",
+   "Todo en una pantalla. Capturas de un sistema de gestión hecho por SOBRA con números de ejemplo.",
+   "Primero charlamos, después lo armamos. Sistemas a medida desde USD 2.400."
+  ],
+  "estado": "propuesta, sin aprobar"
+ }
+]
