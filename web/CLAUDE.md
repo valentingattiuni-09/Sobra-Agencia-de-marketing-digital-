@@ -63,3 +63,4 @@ dentro del archivo. No los borres ni los reescribas: editá solo el texto, el CS
 - La de 2.201.531 es el mismo reel que llegó a 3.177.384: mantener esa aclaración y no sumarla a los totales.
 - Los totales de `#estadisticas` suman 6 reels distintos. Si se agrega uno, recalcularlos.
 - No se nombra al cliente hasta tener su permiso.
+- No decir cuántas personas son en el equipo ("un equipo de especialistas") ni usar "3 millones" como titular: a Valentín le suena a techo.
