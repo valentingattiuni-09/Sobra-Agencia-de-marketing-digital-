@@ -1,3 +1,50 @@
 Fotos: Pexels (licencia Pexels), el nombre de cada archivo es su número en pexels.com/photo/NUMERO. Las capturas y pantallas son de la web de SOBRA. logo-pincel.png salió de una captura del perfil: reemplazar por el original.
 Los archivos que empiezan con u son de Unsplash (licencia Unsplash): images.unsplash.com/photo-NUMERO...
 La carpeta privado/ no está en el repo: son fotos, videos y piezas de Mestura (Drive de SOBRA) y capturas de la tienda de prueba de Albertito Calzados. Sin esa carpeta, las placas de tres, proceso, foto, campana, paginas, tienda-4, oficio-3, oficio-5 e instagram-5 salen incompletas.
+
+Los archivos que empiezan con x- son de Unsplash (licencia Unsplash), images.unsplash.com/photo-NUMERO:
+x-grua.jpg 1429497419816
+x-ropa.jpg 1441986300917
+x-filtro.jpg 1442512595331
+x-firma.jpg 1450101499163
+x-barra.jpg 1453614512568
+x-reunion.jpg 1454165804606
+x-tablero.jpg 1460925895917
+x-abierto.jpg 1472851294608
+x-brindis.jpg 1495474472287
+x-oficina.jpg 1497366216548
+x-cafes.jpg 1498804103079
+x-cafe.jpg 1501339847302
+x-plano.jpg 1503387762
+x-excava.jpg 1503708928676
+x-obra.jpg 1504307651254
+x-equipo.jpg 1504384308090
+x-chispas.jpg 1504917595217
+x-latte.jpg 1509042239860
+x-panes.jpg 1509440159596
+x-app.jpg 1512941937669
+x-camara.jpg 1516035069371
+x-compu.jpg 1516321318423
+x-vidriera.jpg 1517433670267
+x-espresso.jpg 1517646287270
+x-salon.jpg 1521017432531
+x-mesa.jpg 1521737604893
+x-fila.jpg 1541888946425
+x-junta.jpg 1542744173
+x-deposito.jpg 1553413077
+x-cafeteria.jpg 1554118811
+x-facturas.jpg 1554224155
+x-medialuna.jpg 1555507036
+x-cobro.jpg 1556740738
+x-posnet.jpg 1556742049
+x-cocina.jpg 1556910103
+x-tarjeta.jpg 1563013544
+x-chef.jpg 1566554273541
+x-entrega.jpg 1566576721346
+x-bandejas.jpg 1568254183919
+x-taza.jpg 1572442388796
+x-galpon.jpg 1586528116311
+x-hogaza.jpg 1589367920969
+x-carpintero.jpg 1589939705384
+x-caja.jpg 1607166452427
+x-calle.jpg 1559925393

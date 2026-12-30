@@ -9,7 +9,7 @@ css=re.sub(r'content="Tres carruseles[^"]*"','content="Carruseles de Instagram d
 D=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo']
 import datetime as d
 if 'video{' not in css: css+='video{width:100%;max-width:400px;aspect-ratio:9/16;display:block;margin:auto;background:#000}.g img{aspect-ratio:4/5;object-fit:cover}'
-h=css+f'</style></head><body><main><h1>Enero en <b>SOBRA</b></h1><p style="margin:0">{len(C)} posts, 2 por día (12:30 y 20:00), del 2 al 31 de enero: 28 de sistemas y obra, 14 de e-commerce y webs, 14 de redes y 4 tuyos. Tocá uno para verlo entero. No hay nada programado.</p><nav class="g" aria-label="Publicaciones">'
+h=css+f'</style></head><body><main><h1>Enero en <b>SOBRA</b></h1><p style="margin:0">{len(C)} posts, 2 por día (12:30 y 20:00), del 2 al 31 de enero: 23 de sistemas, 17 de e-commerce, 17 de redes y 3 de presentación. Tocá uno para verlo entero. No hay nada programado.</p><nav class="g" aria-label="Publicaciones">'
 for c in C:
     s=c['imagenes'][0].split('/')[1].rsplit('-',1)[0];n=c['publish_at'][8:10].lstrip('0')+'/'+c['publish_at'][6];h+=f'<a href="#v-{s}"><img src="{c["imagenes"][0]}" width="1080" height="1350" alt=""><span><b>{n}</b> {c["titulo"]}</span></a>'
 h+='</nav>'
