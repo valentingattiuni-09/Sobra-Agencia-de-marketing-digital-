@@ -1,7 +1,7 @@
 [
  {
   "foco": "Presentación",
-  "titulo": "Me robaron todos mis ahorros",
+  "titulo": "Hola, soy Valen",
   "publish_at": "2027-01-02T12:30:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
@@ -10,17 +10,29 @@
    "placas/hola-2.jpg",
    "placas/hola-3.jpg",
    "placas/hola-4.jpg",
-   "placas/hola-5.jpg"
+   "placas/hola-5.jpg",
+   "placas/hola-6.jpg",
+   "placas/hola-7.jpg",
+   "placas/hola-8.jpg",
+   "placas/hola-9.jpg",
+   "placas/hola-10.jpg"
   ],
-  "caption": "Me robaron todos mis ahorros. Y así nació SOBRA 👇\n\nSoy Valentín. En 2023 me fui a Italia a trabajar de instructor de kite y en 2024 volví, porque lo único que quería era estar en el agua.\n\nEse año, en Fuerteventura, me robaron todo lo que había ahorrado. Y me puse a buscar otra forma de vivir viajando.\n\nEstaba terminando Marketing y Publicidad, así que salí a buscar un cliente. Uno. Después llegaron diez más.\n\n¿Qué harías vos si mañana arrancás de cero? Te leo. Mañana, la segunda parte.",
+  "caption": "Hola, soy Valen 👋\n\nHace mucho que muestro lo que hacemos y nunca conté cómo empezó.\n\nYo quería andar en kite. Me fui a Italia a dar clases, después a Fuerteventura, y ahí me robaron todo lo que había ahorrado.\n\nEstaba terminando Marketing y pensé: ¿y si trabajo de esto, desde donde esté? Conseguí un cliente. Después diez más. Y en el medio, 18 países, una compu y un montón de cafés con wifi.\n\nHoy somos un equipo y sigo aprendiendo todos los días.\n\nAhora contame vos: ¿cómo empezaste con lo tuyo?",
   "alt": [
-   "Me robaron todos mis ahorros. y así nació SOBRA. Valentín sentado en la baranda de un camión, en la montaña.",
-   "Yo sólo quería andar en kite. En 2023 me fui a Italia, de instructor. En 2024 volví, por lo mismo. Valentín en un cuatriciclo, en la playa.",
-   "Hasta que un día, en Fuerteventura. Me robaron todo lo que había ahorrado. Y pensé: no puede ser que esto sea así.",
-   "Quería libertad para viajar. Estaba terminando de estudiar. Salí a buscar un cliente. Todos para manejarles las redes. Mesa con tablet, teclado y cuaderno.",
-   "Y ahí me di cuenta: podía trabajar viajando. ¿Qué harías vos si mañana arrancás de cero? Contame en los comentarios. Mañana te cuento cómo siguió. Persona trabajando con la compu acostada en el pasto, al lado del agua."
+   "Video de Valen saltando con el kite frente a la montaña. Hola, soy Valen.",
+   "Hace unos años, lo único que quería era andar en kite. Me fui a Italia a dar clases.",
+   "Hasta que en Fuerteventura me robaron todos mis ahorros.",
+   "Ahí pensé que tenía que haber otra forma de seguir viajando.",
+   "Estaba terminando Marketing y salí a buscar un cliente. Después llegaron diez más.",
+   "Y un día me di cuenta: podía trabajar desde cualquier lado.",
+   "En un año y medio conocí 18 países.",
+   "En el camino se fue armando un equipo.",
+   "Yo sólo quería viajar. Y sin querer me hice fan de la comunicación. Así nació Sobra.",
+   "Nueve fotos de Valen viajando y trabajando."
   ],
-  "estado": "borrador, falta la historia y las fotos de Valentín"
+  "estado": "borrador, falta la historia y las fotos de Valentín",
+  "portada_poster": "placas/hola-1.jpg",
+  "portada_video": "placas/hola-1.mp4"
  },
  {
   "foco": "Sistemas a medida",
@@ -46,26 +58,30 @@
   ]
  },
  {
-  "foco": "Presentación",
+  "foco": "Manejo de redes",
   "publish_at": "2027-01-03T12:30:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
-  "caption": "18 países en un año y medio, sin dejar de trabajar 🌍\n\nNo lo hice solo. Armé un equipo: yo estudiaba al cliente y pensaba la estrategia, y alguien iba al local a filmar.\n\nDespués me pidieron páginas web. Con las tiendas online me enganché con cómo compra la gente. Y de curiosos terminamos haciendo sistemas a medida para empresas, sobre todo constructoras.\n\nQuería viajar y, sin querer, me hice fan de la comunicación.\n\nLo próximo es para obras: saber quién llegó a trabajar y quién no. Si querés enterarte primero, escribinos OBRA.",
+  "caption": "A fines de 2009, Domino’s salió a contar lo que sus clientes le criticaban: que la masa parecía cartón y la salsa, kétchup 🍕\n\nPero antes de decirlo, cambió la receta. En el trimestre siguiente vendió 14,3 % más en sus locales de Estados Unidos. La empresa se lo atribuye a la pizza nueva, y por eso el orden importa: primero arreglar, después contar.\n\n¿Qué es lo que más te critican a vos? Dejalo acá abajo y pensamos juntos cómo contarlo.\n\nFuentes: resultados de Domino’s, primer trimestre de 2010. Aronson, Willerman y Floyd, 1966.",
   "alt": [
-   "18 países en un año y medio. sin dejar de trabajar. Valentín cruzando una calle.",
-   "¿Cómo? No lo hice solo",
-   "Una cosa llevó a la otra",
-   "Hoy somos un equipo. páginas web hechas",
-   "Y se viene algo para las obras. Vas a saber quién llegó a trabajar y quién no, sin llamar a nadie. ¿Querés enterarte primero? Escribinos OBRA. Valentín junto a una moto."
+   "Domino’s pagó publicidad para decir que su pizza era mala. Y vendió más. Te cuento por qué.",
+   "En los avisos mostraron las críticas de sus propios clientes. La masa parecía cartón. La salsa parecía kétchup. Estados Unidos, diciembre de 2009",
+   "Pero antes de salir a contarlo cambiaron la receta. Masa, salsa y queso nuevos. Probaron 36 combinaciones.",
+   "¿El resultado? +14,3 %. de ventas en sus locales de Estados Unidos, contra el mismo trimestre del año anterior. Primer trimestre de 2010. La empresa se lo atribuye a la pizza nueva. Fuente: Domino’s",
+   "En psicología se llama. efecto pratfall. Si sos bueno en lo tuyo, admitir un error te hace más humano y caés mejor. Si no sos bueno, te hunde. . Por eso primero arreglaron la pizza. Aronson, Willerman y Floyd, 1966",
+   "Hacelo en tu negocio. 1. Buscá la crítica que más te repiten. 2. Arreglala de verdad. 3. Contá cómo era antes, qué cambiaste y mostralo",
+   "¿Qué es lo que más te critican. ? Dejalo en los comentarios y pensamos juntos cómo contarlo."
   ],
   "estado": "propuesta, sin aprobar",
-  "titulo": "18 países en un año y medio",
+  "titulo": "Domino’s pagó para decir que su pizza era mala",
   "imagenes": [
-   "placas/preguntame-1.jpg",
-   "placas/preguntame-2.jpg",
-   "placas/preguntame-3.jpg",
-   "placas/preguntame-4.jpg",
-   "placas/preguntame-5.jpg"
+   "placas/malapizza-1.jpg",
+   "placas/malapizza-2.jpg",
+   "placas/malapizza-3.jpg",
+   "placas/malapizza-4.jpg",
+   "placas/malapizza-5.jpg",
+   "placas/malapizza-6.jpg",
+   "placas/malapizza-7.jpg"
   ]
  },
  {
@@ -73,22 +89,26 @@
   "publish_at": "2027-01-03T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
-  "caption": "¿Dónde va el carrito de tu tienda? Donde todos lo buscan 🛒\n\nArriba a la derecha y siempre a la vista. No es falta de creatividad: es que nadie quiere aprender a usar tu tienda.\n\nOjo con usar el dibujito solo: en pruebas del instituto Baymard hubo gente que lo confundió con el botón de agregar. Poné también el texto.\n\nGuardalo y mirá la tuya.",
+  "caption": "Una tienda online pedía crear una cuenta antes de pagar. Cambiaron ese botón por uno que decía “Continuar” y las ventas subieron 45 % 🛒\n\nLo contó Jared Spool en 2009, sin decir qué tienda era. La idea sigue sirviendo: cada paso que agregás antes de pagar es una oportunidad para irse.\n\nHacé la prueba hoy: entrá a tu tienda desde el celu y comprá algo. ¿Cuántos pasos contaste?\n\nMandáselo a alguien que vende online.",
   "alt": [
-   "¿Cuánto tardan en encontrar tu carrito? arriba a la derecha. con texto, no solo el dibujo",
-   "El dibujo solo confunde. En pruebas de Baymard hubo gente que confundió el ícono del carrito con el botón de agregar. Fuente: Baymard Institute, compras desde el celular",
-   "Cuando agrega, que se note. Foto, cantidad, total y dos caminos claros.",
-   "En el celu, el botón lo acompaña. se queda fijo abajo. cerca del pulgar",
-   "No inventes dónde va Ponelo donde lo esperan. Guardalo y abrí tu tienda desde el celu. ¿La revisamos juntos? Escribinos TIENDA"
+   "El botón que le costaba 300 millones a una tienda online. Y capaz que la tuya también lo tiene.",
+   "Elegías todo, ibas a pagar y aparecía esto. Tu email. Tu contraseña. Registrarse. Para comprar, primero había que hacerse una cuenta.",
+   "Lo que hicieron fue cambiar el botón. Registrarse. Continuar. Y una aclaración: no hace falta tener cuenta para comprar.",
+   "+45 %. de ventas. Y 300 millones de dólares más. en el primer año. Lo contó Jared Spool, especialista en experiencia de usuario, en 2009. No dijo qué tienda era.",
+   "Eso se llama fricción. Cada cosa que le pedís al cliente antes de pagar es una oportunidad para irse. No le faltan ganas de comprar. Le sobran pasos. .",
+   "Entrá a tu tienda desde el celu y comprá algo. 1. ¿Te deja pagar sin crear una cuenta? 2. ¿Te pide sólo lo que necesita para enviarte el pedido? 3. ¿Te ofrece registrarte recién después de pagar?",
+   "¿Cuántos pasos tiene tu tienda. ? Contalos y dejá el número en los comentarios. Mandáselo a alguien que vende online."
   ],
   "estado": "propuesta, sin aprobar",
-  "titulo": "¿Cuánto tardan en encontrar tu carrito?",
+  "titulo": "El botón de los 300 millones",
   "imagenes": [
-   "placas/carritoasi-1.jpg",
-   "placas/carritoasi-2.jpg",
-   "placas/carritoasi-3.jpg",
-   "placas/carritoasi-4.jpg",
-   "placas/carritoasi-5.jpg"
+   "placas/boton-1.jpg",
+   "placas/boton-2.jpg",
+   "placas/boton-3.jpg",
+   "placas/boton-4.jpg",
+   "placas/boton-5.jpg",
+   "placas/boton-6.jpg",
+   "placas/boton-7.jpg"
   ]
  },
  {
@@ -188,22 +208,26 @@
   "publish_at": "2027-01-06T12:30:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
-  "caption": "¿De qué te sirve un sistema en una obra? De esto 🏗️\n\nEl material se pide con cantidad y fecha. Las horas se cargan el mismo día. El remito tiene foto. Y vos sabés cuánto llevás gastado sin esperar a fin de mes.\n\nMandáselo a alguien que esté construyendo.\n\nEl sistema que ves es el que hicimos para Los Crispines, con datos de ejemplo.",
+  "caption": "En 2020, en Inglaterra, 15.841 casos de covid quedaron afuera del conteo diario. Según la BBC, por el límite de filas de un formato viejo de Excel.\n\nLo peor de una planilla no es el error que ves. Es el que no avisa.\n\nTres preguntas para la tuya: ¿alguien controla que lo cargado sea lo que entró?, ¿hay una sola versión?, ¿te avisa si falta un dato?\n\n¿Qué cosa importante de tu negocio depende de un Excel? Contanos.\n\nFuentes: Public Health England y BBC, octubre de 2020.",
   "alt": [
-   "“Te mandé un audio” no es un pedido",
-   "Antes de empezar. Esto se carga una vez y ordena todo lo demás",
-   "Todos los días",
-   "Y vos mirás esto. Cotizado, gastado y avance en una sola pantalla. Sistema de Los Crispines, con datos de ejemplo",
-   "La obra no se desordena sola Le falta un lugar. Mandáselo a alguien que esté construyendo. ¿Querés verlo con tu obra? Escribinos OBRA"
+   "Un Excel dejó afuera 15.841. casos de covid. Pasó en Inglaterra, y tardaron días en darse cuenta.",
+   "Octubre de 2020. Los laboratorios mandaban los resultados y Salud Pública los juntaba en planillas. El problema: usaban un formato de Excel de los 80",
+   "Cada planilla tenía un límite de filas. 65.534. caso. 65.535. caso. 65.536. caso. afuera. afuera. afuera. Lo que no entraba, no se cargaba. Según la BBC. El organismo habló de un “problema técnico”.",
+   "Los rastreadores de contactos se enteraron tarde. Eran casos del 25 de septiembre al 2 de octubre. En algunos, el aviso se atrasó hasta una semana.",
+   "Es un error silencioso. No aparece un cartel rojo. La planilla abre, suma y parece que está todo bien. Te enterás cuando ya es tarde. .",
+   "Tres preguntas para tu planilla. 1. ¿Alguien controla que lo que se cargó sea lo mismo que entró? 2. ¿Hay una sola versión o cada uno tiene la suya? 3. Si falta un dato, ¿te avisa o lo descubrís vos?",
+   "¿Qué cosa importante depende de un Excel. ? Contanos en los comentarios. Y mandáselo al que maneja la planilla."
   ],
   "estado": "propuesta, sin aprobar",
-  "titulo": "“Te mandé un audio” no es un pedido",
+  "titulo": "Un Excel dejó afuera 15.841 casos",
   "imagenes": [
-   "placas/porobra-1.jpg",
-   "placas/porobra-2.jpg",
-   "placas/porobra-3.jpg",
-   "placas/porobra-4.jpg",
-   "placas/porobra-5.jpg"
+   "placas/planillacovid-1.jpg",
+   "placas/planillacovid-2.jpg",
+   "placas/planillacovid-3.jpg",
+   "placas/planillacovid-4.jpg",
+   "placas/planillacovid-5.jpg",
+   "placas/planillacovid-6.jpg",
+   "placas/planillacovid-7.jpg"
   ]
  },
  {
@@ -786,22 +810,22 @@
   "publish_at": "2027-01-19T12:30:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
-  "caption": "¿Cuántos datos le pedís a alguien que ya quiere pagarte? 🧾\n\nEl promedio de las tiendas que midió Baymard en 2024 fue de 11,3 casilleros. Con 8 alcanza.\n\nCada dato de más es una excusa para dejarlo “para después”. Y obligar a crear una cuenta es la más común.\n\nGuardalo y contá los tuyos.",
+  "caption": "¿Dónde va el carrito de tu tienda? Donde todos lo buscan 🛒\n\nArriba a la derecha y siempre a la vista. No es falta de creatividad: es que nadie quiere aprender a usar tu tienda.\n\nOjo con usar el dibujito solo: en pruebas del instituto Baymard hubo gente que lo confundió con el botón de agregar. Poné también el texto.\n\nGuardalo y mirá la tuya.",
   "alt": [
-   "¿Tantos datos para vender una remera? Casilleros para pagar. Fuente: Baymard Institute, 2024",
-   "Con esto alcanza",
-   "La cuenta, después. Vino a comprar, no a registrarse",
-   "Que ayude a completar",
-   "Cada dato de más es una excusa para irse. Contá los casilleros de tu tienda y sacá uno. ¿Te ayudamos a acortarla? Escribinos TIENDA"
+   "¿Cuánto tardan en encontrar tu carrito? arriba a la derecha. con texto, no solo el dibujo",
+   "El dibujo solo confunde. En pruebas de Baymard hubo gente que confundió el ícono del carrito con el botón de agregar. Fuente: Baymard Institute, compras desde el celular",
+   "Cuando agrega, que se note. Foto, cantidad, total y dos caminos claros.",
+   "En el celu, el botón lo acompaña. se queda fijo abajo. cerca del pulgar",
+   "No inventes dónde va Ponelo donde lo esperan. Guardalo y abrí tu tienda desde el celu. ¿La revisamos juntos? Escribinos TIENDA"
   ],
   "estado": "propuesta, sin aprobar",
-  "titulo": "¿Tantos datos para vender una remera?",
+  "titulo": "¿Cuánto tardan en encontrar tu carrito?",
   "imagenes": [
-   "placas/campos-1.jpg",
-   "placas/campos-2.jpg",
-   "placas/campos-3.jpg",
-   "placas/campos-4.jpg",
-   "placas/campos-5.jpg"
+   "placas/carritoasi-1.jpg",
+   "placas/carritoasi-2.jpg",
+   "placas/carritoasi-3.jpg",
+   "placas/carritoasi-4.jpg",
+   "placas/carritoasi-5.jpg"
   ]
  },
  {
@@ -1177,22 +1201,22 @@
   "publish_at": "2027-01-27T20:00:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "content_type": "CAROUSEL",
-  "caption": "¿Esa plata es tuya o del negocio? 🤔\n\nSacar de la caja cuando hace falta es la forma más rápida de no saber si ganás.\n\nPonete un sueldo fijo, con fecha. Y una vez por mes mirá cuatro números: lo que entró, lo que salió, lo que te deben y lo que debés.\n\nMandáselo a tu socio.",
+  "caption": "¿De qué te sirve un sistema en una obra? De esto 🏗️\n\nEl material se pide con cantidad y fecha. Las horas se cargan el mismo día. El remito tiene foto. Y vos sabés cuánto llevás gastado sin esperar a fin de mes.\n\nMandáselo a alguien que esté construyendo.\n\nEl sistema que ves es el que hicimos para Los Crispines, con datos de ejemplo.",
   "alt": [
-   "¿Esa plata es tuya o del negocio?",
-   "Cómo sacás plata. Si queda ganancia, se reparte aparte",
-   "Cuatro números por mes",
-   "Qué te están diciendo",
-   "Primero separá Después crecé. Mandáselo a tu socio antes de fin de mes. ¿Querés ver los cuatro juntos? Escribinos ORDEN"
+   "“Te mandé un audio” no es un pedido",
+   "Antes de empezar. Esto se carga una vez y ordena todo lo demás",
+   "Todos los días",
+   "Y vos mirás esto. Cotizado, gastado y avance en una sola pantalla. Sistema de Los Crispines, con datos de ejemplo",
+   "La obra no se desordena sola Le falta un lugar. Mandáselo a alguien que esté construyendo. ¿Querés verlo con tu obra? Escribinos OBRA"
   ],
   "estado": "propuesta, sin aprobar",
-  "titulo": "Tu plata o la del negocio",
+  "titulo": "“Te mandé un audio” no es un pedido",
   "imagenes": [
-   "placas/economia-1.jpg",
-   "placas/economia-2.jpg",
-   "placas/economia-3.jpg",
-   "placas/economia-4.jpg",
-   "placas/economia-5.jpg"
+   "placas/porobra-1.jpg",
+   "placas/porobra-2.jpg",
+   "placas/porobra-3.jpg",
+   "placas/porobra-4.jpg",
+   "placas/porobra-5.jpg"
   ]
  },
  {
